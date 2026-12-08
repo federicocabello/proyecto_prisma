@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useState } from "react";
 
 const currency = new Intl.NumberFormat("es-AR", {
   style: "currency",
@@ -201,39 +201,6 @@ function FerreteriaSales({
     .filter((sale) => isTodaySale(sale) && isCounterSale(sale))
     .reduce((sum, sale) => sum + sale.total, 0);
 
-  const reports = useMemo(() => {
-    const total = sales.reduce((sum, sale) => sum + sale.total, 0);
-    const cost = sales.reduce((sum, sale) => sum + (sale.cost ?? sale.total * 0.68), 0);
-
-    return [
-      { month: "Abril", sales: 1510000, profit: 438000, orders: 174 },
-      { month: "Mayo", sales: 1890000, profit: 566000, orders: 216 },
-      {
-        month: "Junio",
-        sales: total,
-        profit: Math.max(0, total - cost),
-        orders: sales.length,
-      },
-    ];
-  }, [sales]);
-
-  const dailyReports = useMemo(() => {
-    return dayLabels.map((day) => {
-      const daySales = sales.filter((sale) => sale.day === day);
-      const total = daySales.reduce((sum, sale) => sum + sale.total, 0);
-      const cost = daySales.reduce(
-        (sum, sale) => sum + (sale.cost ?? sale.total * 0.68),
-        0
-      );
-
-      return {
-        label: day,
-        sales: total,
-        profit: Math.max(0, total - cost),
-      };
-    });
-  }, [sales]);
-
   const updateSaleForm = (field, value) => {
     setSaleForm((current) => ({ ...current, [field]: value }));
   };
@@ -370,25 +337,6 @@ function FerreteriaSales({
       acc[label] = { label, value: (acc[label]?.value ?? 0) + sale.total };
       return acc;
     }, {});
-    const monthData = reports.map((report) => ({
-      label: report.month.slice(0, 3),
-      sales:
-        report.month === "Junio"
-          ? monthSales.reduce((sum, sale) => sum + sale.total, 0)
-          : report.sales,
-      cost:
-        report.month === "Junio"
-          ? monthSales.reduce((sum, sale) => sum + (sale.cost ?? sale.total * 0.68), 0)
-          : Math.round(report.sales - report.profit),
-      profit:
-        report.month === "Junio"
-          ? Math.max(
-              0,
-              monthSales.reduce((sum, sale) => sum + sale.total, 0) -
-                monthSales.reduce((sum, sale) => sum + (sale.cost ?? sale.total * 0.68), 0)
-            )
-          : report.profit,
-    }));
     const customerData = Object.values(customerGroups)
       .sort((first, second) => second.value - first.value)
       .slice(0, 5);

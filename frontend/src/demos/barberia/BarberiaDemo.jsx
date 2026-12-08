@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 
 import DemoNotice from "../components/DemoNotice";
@@ -236,7 +236,7 @@ function BarberiaStats({ appointments, clients }) {
   );
 }
 
-function QuickAppointment({ services, barbers, clients, setClients, appointments, setAppointments }) {
+function QuickAppointment({ services, barbers, clients, setClients, setAppointments }) {
   const [form, setForm] = useState({
     client: clients[0]?.name ?? "",
     phone: "",
@@ -378,7 +378,7 @@ function statusClass(status) {
   return "bg-amber-100 text-amber-700";
 }
 
-function Agenda({ appointments, setAppointments }) {
+function Agenda({ appointments }) {
   const grouped = ["Hoy", "Mañana", "Viernes", "Sabado"].map((date) => ({
     date,
     items: appointments.filter((item) => item.date === date),

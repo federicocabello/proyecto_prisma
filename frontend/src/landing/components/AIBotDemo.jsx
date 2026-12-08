@@ -27,7 +27,7 @@ const messages = [
 
 function AIBotDemo() {
   return (
-    <section className="bg-slate-50 px-5 py-20 text-slate-900 md:px-6">
+    <section id="chatbot" className="bg-slate-50 px-5 py-20 text-slate-900 md:px-6">
       <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:items-center">
         <div>
           <p className="font-bold text-[#00D38E]">

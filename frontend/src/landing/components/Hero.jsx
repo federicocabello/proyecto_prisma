@@ -13,7 +13,7 @@ function Hero() {
             Desarrollo · Automatización · Marketing
           </span>
 
-          <h2 className="relative mt-7 max-w-3xl pr-12 text-4xl font-black leading-tight tracking-tight text-white sm:pr-20 sm:text-5xl md:pr-28 md:text-6xl">
+          <h1 className="relative mt-7 max-w-3xl pr-12 text-4xl font-black leading-tight tracking-tight text-white sm:pr-20 sm:text-5xl md:pr-28 md:text-6xl">
             Potenciá{" "}
             tus <span className="text-[#00D38E]">ganancias</span> con nuestras herramientas
             <span className="rocket-profit" aria-hidden="true">
@@ -22,10 +22,10 @@ function Hero() {
               <span className="rocket-profit__spark rocket-profit__spark--two" />
               <span className="rocket-profit__icon">🚀</span>
             </span>
-          </h2>
+          </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-8 text-slate-300 md:text-lg">
-            En <strong className="text-[#00D38E]">Prisma</strong> desarrollamos sistemas, páginas webs y automatizaciones agentes para organizar y hacer crecer tu negocio.
+            En <strong className="text-[#00D38E]">Prisma</strong> desarrollamos sistemas, páginas web y agentes con IA para organizar y hacer crecer tu negocio.
           </p>
 
           <div className="mt-8 grid gap-3 sm:flex sm:flex-wrap">
@@ -49,7 +49,7 @@ function Hero() {
         <div className="animate-float-soft">
           <div className="animate-pulse-glow rounded-4xl border border-[#00D38E]/20 bg-white/10 p-4 shadow-2xl backdrop-blur">
             <div className="rounded-3xl bg-[#0B1628] p-5">
-              <div className="mb-6 flex items-center justify-between gap-4">
+              <div className="mb-4 flex sm:mb-6 items-center justify-between gap-4">
                 <div>
                   <p className="text-sm text-slate-400">
                     Vista previa
@@ -64,27 +64,27 @@ function Hero() {
                 </span>
               </div>
 
-              <div className="grid gap-4 sm:grid-cols-3">
-                <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <p className="text-sm text-slate-400">Clientes</p>
-                  <p className="mt-2 text-3xl font-black text-white">128</p>
-                  <p className="mt-1 text-xs text-[#00D38E]">+12 este mes</p>
+              <div className="grid grid-cols-3 gap-2 sm:gap-4">
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-3 sm:p-4">
+                  <p className="text-xs text-slate-400 sm:text-sm">Clientes</p>
+                  <p className="mt-2 text-xl font-black sm:text-3xl text-white">128</p>
+                  <p className="mt-1 text-[10px] text-[#00D38E] sm:text-xs">+12 este mes</p>
                 </div>
 
-                <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <p className="text-sm text-slate-400">Citas</p>
-                  <p className="mt-2 text-3xl font-black text-white">24</p>
-                  <p className="mt-1 text-xs text-[#00D38E]">Agenda activa</p>
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-3 sm:p-4">
+                  <p className="text-xs text-slate-400 sm:text-sm">Citas</p>
+                  <p className="mt-2 text-xl font-black sm:text-3xl text-white">24</p>
+                  <p className="mt-1 text-[10px] text-[#00D38E] sm:text-xs">Agenda activa</p>
                 </div>
 
-                <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <p className="text-sm text-slate-400">Ventas</p>
-                  <p className="mt-2 text-3xl font-black text-white">$3.2k</p>
-                  <p className="mt-1 text-xs text-[#00D38E]">Control diario</p>
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-3 sm:p-4">
+                  <p className="text-xs text-slate-400 sm:text-sm">Ventas</p>
+                  <p className="mt-2 text-xl font-black sm:text-3xl text-white">$3.2k</p>
+                  <p className="mt-1 text-[10px] text-[#00D38E] sm:text-xs">Control diario</p>
                 </div>
               </div>
 
-              <div className="mt-5 rounded-2xl border border-white/10 bg-white/5 p-4">
+              <div className="mt-5 hidden rounded-2xl border border-white/10 bg-white/5 p-4 sm:block">
                 <p className="mb-4 text-sm font-bold text-white">
                   Herramientas que podemos desarrollar
                 </p>
@@ -109,7 +109,7 @@ function Hero() {
                 </div>
               </div>
 
-              <div className="mt-5 rounded-2xl bg-[#00D38E] p-4 text-[#07111F]">
+              <div className="mt-4 rounded-2xl bg-[#00D38E] p-4 sm:mt-5 text-[#07111F]">
                 <p className="text-sm font-bold">
                   Objetivo:
                 </p>

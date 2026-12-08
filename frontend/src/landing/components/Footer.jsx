@@ -1,4 +1,5 @@
-import "flag-icons/css/flag-icons.min.css";
+import usFlag from "flag-icons/flags/4x3/us.svg";
+import arFlag from "flag-icons/flags/4x3/ar.svg";
 
 function Footer() {
 
@@ -48,14 +49,14 @@ function Footer() {
             <div className="footer-credential-card rounded-2xl border border-white/10 bg-white/5 p-4">
               <div className="flex items-center gap-3">
                 <span className="footer-credential-icon flex h-12 w-14 shrink-0 items-center justify-center rounded-xl bg-white/10 text-xl sm:h-15 sm:w-25">
-                  <span className="fi fi-us"></span>
+                  <img src={usFlag} alt="" className="h-[1em] w-[1.333em] rounded-sm" />
                 </span>
                 <div className="min-w-0">
                   <p className="font-black text-white">
                     +3 años con empresas de EE.UU.
                   </p>
                   <p className="text-sm text-slate-400">
-                    Actualmente trabajo en sistemas de compañias internacionales.
+                    Actualmente trabajo en sistemas de compañías internacionales.
                   </p>
                 </div>
               </div>
@@ -64,7 +65,7 @@ function Footer() {
             <div className="footer-credential-card rounded-2xl border border-white/10 bg-white/5 p-4">
               <div className="flex items-center gap-3">
                 <span className="footer-credential-icon flex h-12 w-14 shrink-0 items-center justify-center rounded-xl bg-white/10 text-xl sm:h-15 sm:w-25">
-                  <span className="fi fi-ar"></span>
+                  <img src={arFlag} alt="" className="h-[1em] w-[1.333em] rounded-sm" />
                 </span>
                 <div className="min-w-0">
                   <p className="font-black text-white">
@@ -101,7 +102,7 @@ function Footer() {
             <div className="flex items-center gap-4">
               <div className="flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-3xl border border-[#00D38E]/30 bg-[#07111F] shadow-lg shadow-[#00D38E]/20">
                 <span className="text-center text-xs font-bold leading-4 text-slate-500">
-                  <img src="/foto_perfil.jpeg" alt="" />
+                  <img src="/foto_perfil.jpeg" alt="Federico, creador de Proyecto Prisma" />
                 </span>
               </div>
 

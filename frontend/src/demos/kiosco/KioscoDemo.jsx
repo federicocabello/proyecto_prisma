@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 
 import DemoNotice from "../components/DemoNotice";
@@ -253,7 +253,7 @@ function KioscoStats({ products, sales, customers }) {
   );
 }
 
-function QuickSale({ products, setProducts, sales, setSales, customers, cart, setCart }) {
+function QuickSale({ products, setProducts, setSales, customers, cart, setCart }) {
   const [query, setQuery] = useState("");
   const [method, setMethod] = useState("Efectivo");
   const [customer, setCustomer] = useState(customers[0]?.name ?? "Venta mostrador");

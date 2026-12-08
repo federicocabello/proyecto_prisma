@@ -380,7 +380,7 @@ function DashboardSummary({ products, sales }) {
   );
 }
 
-function DashboardQuickSale({ products, setProducts, sales, setSales, clients }) {
+function DashboardQuickSale({ products, setProducts, setSales, clients }) {
   const [search, setSearch] = useState("");
   const [selectedProductId, setSelectedProductId] = useState(products[0]?.id ?? "");
   const [quantity, setQuantity] = useState(1);
