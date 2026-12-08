@@ -1,0 +1,10 @@
+# Hostinger (Apache): las rutas de la app (/demo/barberia, etc.) se resuelven en el navegador,
+# así que cualquier ruta que no sea un archivo o carpeta real se sirve con index.html.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
