@@ -10,12 +10,11 @@ function Hero() {
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
         <div className="animate-fade-up">
           <span className="inline-flex rounded-full border border-[#00D38E]/30 bg-[#00D38E]/10 px-4 py-2 text-sm font-semibold text-[#00D38E]">
-            Desarrollo · Automatización · Marketing
+            Para comercios y pymes · San Rafael, Mendoza
           </span>
 
           <h1 className="relative mt-7 max-w-3xl pr-12 text-4xl font-black leading-tight tracking-tight text-white sm:pr-20 sm:text-5xl md:pr-28 md:text-6xl">
-            Potenciá{" "}
-            tus <span className="text-[#00D38E]">ganancias</span> con nuestras herramientas
+            Ordenamos tu negocio y te ayudamos a <span className="text-[#00D38E]">vender más</span>
             <span className="rocket-profit" aria-hidden="true">
               <span className="rocket-profit__trail" />
               <span className="rocket-profit__spark rocket-profit__spark--one" />
@@ -25,22 +24,22 @@ function Hero() {
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-8 text-slate-300 md:text-lg">
-            En <strong className="text-[#00D38E]">Prisma</strong> desarrollamos sistemas, páginas web y agentes con IA para organizar y hacer crecer tu negocio.
+            Turnos, ventas, stock y consultas en un solo lugar. Primero vemos cómo trabajás, después armamos la herramienta justa para tu negocio y te acompañamos todos los meses.
           </p>
 
           <div className="mt-8 grid gap-3 sm:flex sm:flex-wrap">
             <a
-              href="#demos"
+              href="#contacto"
               className="rounded-2xl bg-[#00D38E] px-7 py-4 text-center font-bold text-[#07111F] shadow-xl shadow-[#00D38E]/20 transition hover:scale-105 hover:bg-emerald-300"
             >
-              Explorar demos
+              Contame qué necesitás
             </a>
 
             <a
-              href="#contacto"
+              href="#demos"
               className="rounded-2xl border border-white/15 px-7 py-4 text-center font-bold text-white transition hover:border-[#00D38E]/60 hover:bg-white/5"
             >
-              Quiero mi sistema
+              Ver demos por rubro
             </a>
           </div>
 

@@ -201,7 +201,7 @@ function PintureriaDemo() {
 
 function PintureriaHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de pintureria y quiero un sistema asi para mi negocio."
+    "Hola Federico, vi la demo de pinturería en la web y quiero un sistema así para mi negocio."
   );
 
   return (

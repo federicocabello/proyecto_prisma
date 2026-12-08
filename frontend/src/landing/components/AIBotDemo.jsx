@@ -5,7 +5,7 @@ const messages = [
   },
   {
     from: "bot",
-    text: "¡Hola! Sí. Mañana tengo 10:30, 16:00 y 18:30. ¿Cuál te sirve?",
+    text: "Hola. Sí. Mañana tengo 10:30, 16:00 y 18:30. ¿Cuál te sirve?",
   },
   {
     from: "client",
@@ -31,16 +31,15 @@ function AIBotDemo() {
       <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:items-center">
         <div>
           <p className="font-bold text-[#00D38E]">
-            Chatbot con IA
+            Asistente con IA
           </p>
 
           <h2 className="mt-3 text-3xl font-black md:text-5xl">
-            Desarrollamos agentes automatizados para atender a tus clientes.
+            Tu WhatsApp responde aunque estés cerrado.
           </h2>
 
           <p className="mt-5 text-lg leading-8 text-slate-600">
-            Responden consultas, toman datos y ayudan a convertir mensajes en
-            ventas, turnos o pedidos desde WhatsApp, redes o tu web.
+            Contesta las preguntas de siempre, ofrece horarios, toma nombre y teléfono, y te pasa la conversación cuando hace falta una persona. Funciona en WhatsApp, redes o tu web.
           </p>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">

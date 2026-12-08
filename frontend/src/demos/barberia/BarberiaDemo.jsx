@@ -179,7 +179,7 @@ function MobileTop() {
 
 function BarberiaHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de barberia y quiero un sistema asi para mi negocio."
+    "Hola Federico, vi la demo de barbería en la web y quiero un sistema así para mi negocio."
   );
 
   return (

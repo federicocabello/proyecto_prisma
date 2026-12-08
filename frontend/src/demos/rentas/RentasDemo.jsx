@@ -234,7 +234,7 @@ function MobileTop() {
 
 function RentasHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de alquileres y quiero un sistema asi para administrar propiedades."
+    "Hola Federico, vi la demo de alquileres en la web y quiero un sistema así para mi negocio."
   );
 
   return (

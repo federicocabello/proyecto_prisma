@@ -185,7 +185,7 @@ function MobileTop() {
 
 function ClinicaHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de clinica y quiero un sistema asi para mi consultorio."
+    "Hola Federico, vi la demo de clínica en la web y quiero un sistema así para mi consultorio."
   );
 
   return (

@@ -193,7 +193,7 @@ function KioscoDemo() {
 
 function KioscoHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de kiosco y quiero un sistema asi para mi negocio."
+    "Hola Federico, vi la demo de kiosco en la web y quiero un sistema así para mi negocio."
   );
 
   return (

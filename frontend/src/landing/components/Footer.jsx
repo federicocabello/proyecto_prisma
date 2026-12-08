@@ -22,7 +22,7 @@ function Footer() {
           </div>
 
           <h3 className="text-3xl font-black text-white md:text-5xl">
-            Soy Federico, hablemos de tu proyecto!
+            Soy Federico. Vas a hablar siempre conmigo.
           </h3>
 
           <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-300">
@@ -146,21 +146,21 @@ function Footer() {
 
           <div className="mt-6 rounded-3xl bg-[#00D38E] p-5 text-[#07111F]">
             <p className="font-black">
-              ¿Querés hacer crecer tu negocio?
+              Contame qué te está costando más
             </p>
 
             <p className="mt-2 text-sm font-medium leading-6">
-              Veamos cómo potenciar tus ganancias.
+              Una charla corta, sin compromiso, y vemos por dónde empezar.
             </p>
 
             <a
-              href="https://wa.me/5492604659499"
+              href={`https://wa.me/5492604659499?text=${encodeURIComponent("Hola Federico, vi la web de Proyecto Prisma y quiero consultar por mi negocio.")}`}
               target="_blank"
               rel="noreferrer"
               className="footer-meeting-button mt-4 inline-flex w-full items-center justify-center gap-4 rounded-2xl bg-[#07111F] px-5 py-3 text-center text-sm font-black text-white transition hover:scale-105 sm:w-auto"
             >
               <span className="footer-meeting-hand scale-150" aria-hidden="true">👉</span>
-              Agendemos una reunión
+              Escribime por WhatsApp
             </a>
           </div>
         </div>
@@ -168,7 +168,7 @@ function Footer() {
 
       <div className="relative mx-auto mt-12 flex max-w-7xl flex-col gap-3 border-t border-white/10 pt-6 text-sm text-slate-500 md:flex-row md:items-center md:justify-center">
         <p>
-          © {new Date().getFullYear()} Proyecto Prisma • Soluciones para negocios.
+          © {new Date().getFullYear()} Proyecto Prisma • Soluciones para negocios • San Rafael, Mendoza.
         </p>
       </div>
     </footer>

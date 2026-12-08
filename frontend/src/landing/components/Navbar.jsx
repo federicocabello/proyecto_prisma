@@ -1,12 +1,11 @@
 import { useEffect, useState } from "react";
 
 const links = [
-  { href: "#inicio", label: "Inicio" },
+  { href: "#problemas", label: "Qué resolvemos" },
   { href: "#demos", label: "Demos" },
-  { href: "#chatbot", label: "Agentes IA" },
-  { href: "#planes", label: "Precios" },
-  { href: "#webs", label: "Páginas" },
-  { href: "#estrategia", label: "Asesoría comercial" },
+  { href: "#como", label: "Cómo trabajamos" },
+  { href: "#planes", label: "Planes" },
+  { href: "#preguntas", label: "Preguntas" },
   { href: "#contacto", label: "Contacto" },
 ];
 
@@ -52,10 +51,10 @@ function Navbar() {
 
         <div className="flex items-center gap-3">
           <a
-            href="#planes"
+            href="#contacto"
             className="cursor-pointer hidden rounded-full bg-[#00D38E] px-5 py-2.5 text-sm font-bold text-[#07111F] shadow-lg shadow-[#00D38E]/20 transition hover:scale-105 hover:bg-emerald-300 sm:inline-flex"
           >
-            7 días gratis
+            Hablemos
           </a>
 
           <button
@@ -91,11 +90,11 @@ function Navbar() {
           </div>
 
           <a
-            href="#planes"
+            href="#contacto"
             onClick={close}
             className="mt-3 block rounded-2xl bg-[#00D38E] px-5 py-3.5 text-center font-bold text-[#07111F]"
           >
-            Probalo 7 días gratis
+            Contame qué necesitás
           </a>
         </div>
       )}

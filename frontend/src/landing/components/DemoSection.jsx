@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 
-const demos = [
+const allDemos = [
   {
     icon: "🧰",
     title: "Sistema para Ferretería",
@@ -76,6 +76,9 @@ const demos = [
   },
 ];
 
+// Las demos que todavía no están listas no se muestran.
+const demos = allDemos.filter((demo) => demo.active);
+
 function DemoSection() {
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -109,12 +112,11 @@ function DemoSection() {
           <p className="font-bold text-[#00D38E]">Demos por rubro</p>
 
           <h2 className="mt-3 text-3xl font-black md:text-5xl">
-            Mirá cómo podría funcionar tu negocio.
+            Mirá cómo quedaría en tu negocio.
           </h2>
 
           <p className="mt-5 text-lg leading-8 text-slate-600">
-            Elegí un rubro y explorá un sistema pensado para vender, organizar
-            tareas y controlar mejor cada movimiento.
+            Son sistemas funcionando con datos de prueba. Entrá, tocá todo y fijate si se parece a lo que necesitás.
           </p>
         </div>
 
