@@ -24,7 +24,7 @@ function FerreteriaOrders({ orders, setOrders }) {
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Pedidos</h3>
         <p className="mt-1 text-sm text-slate-500">
-          Seguimiento de encargues y presupuestos que pasan a preparacion.
+          Seguimiento de encargues y presupuestos que pasan a preparación.
         </p>
       </div>
 

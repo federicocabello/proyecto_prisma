@@ -130,7 +130,7 @@ function FerreteriaProducts({ products, setProducts, compact = false }) {
           <p className="mt-1 text-sm text-slate-500">
             {compact
               ? "Consulta precio, stock y estado del producto antes de vender."
-              : "Agrega productos, modifica precios y controla el stock disponible."}
+              : "Agregá productos, modificá precios y controlá el stock disponible."}
           </p>
         </div>
       </div>
@@ -160,12 +160,12 @@ function FerreteriaProducts({ products, setProducts, compact = false }) {
               </p>
               <p className="mt-1 text-xl font-black text-slate-950">
                 {lowStockCount
-                  ? `${lowStockCount} productos necesitan reposicion`
+                  ? `${lowStockCount} productos necesitan reposición`
                   : "No hay productos bajos en stock"}
               </p>
               <p className="mt-1 text-sm font-semibold text-slate-500">
                 {lowStockCount
-                  ? "Toca aca para verlos abajo y modificar stock, minimo o precio."
+                  ? "Toca aca para verlos abajo y modificar stock, mínimo o precio."
                   : "El inventario esta dentro de los niveles configurados."}
               </p>
             </div>
@@ -191,7 +191,7 @@ function FerreteriaProducts({ products, setProducts, compact = false }) {
           <input
             value={form.category}
             onChange={(event) => updateForm("category", event.target.value)}
-            placeholder="Categoria"
+            placeholder="Categoría"
             className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]"
           />
           <input
@@ -207,7 +207,7 @@ function FerreteriaProducts({ products, setProducts, compact = false }) {
             min="0"
             value={form.minStock}
             onChange={(event) => updateForm("minStock", event.target.value)}
-            placeholder="Minimo"
+            placeholder="Mínimo"
             className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]"
           />
           <input
@@ -257,7 +257,7 @@ function FerreteriaProducts({ products, setProducts, compact = false }) {
           type="search"
           value={search}
           onChange={(event) => setSearch(event.target.value)}
-          placeholder="Buscar producto o categoria"
+          placeholder="Buscar producto o categoría"
           className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-700 outline-none transition focus:border-[#00D38E] focus:bg-white"
         />
 
@@ -325,7 +325,7 @@ function FerreteriaProducts({ products, setProducts, compact = false }) {
                   <p className="font-black text-slate-950">{product.stock}</p>
                 </div>
                 <div className="rounded-xl bg-slate-50 p-3">
-                  <p className="text-xs text-slate-500">Minimo</p>
+                  <p className="text-xs text-slate-500">Mínimo</p>
                   <p className="font-black text-slate-950">{product.minStock}</p>
                 </div>
                 <div className="rounded-xl bg-slate-50 p-3">
@@ -360,14 +360,14 @@ function FerreteriaProducts({ products, setProducts, compact = false }) {
             <thead className="bg-slate-50 text-slate-500">
               <tr>
                 <th className="px-5 py-4 font-bold">Producto</th>
-                <th className="px-5 py-4 font-bold">Categoria</th>
+                <th className="px-5 py-4 font-bold">Categoría</th>
                 <th className="px-5 py-4 font-bold">Stock</th>
-                <th className="px-5 py-4 font-bold">Minimo</th>
+                <th className="px-5 py-4 font-bold">Mínimo</th>
                 <th className="px-5 py-4 font-bold">Precio costo</th>
                 <th className="px-5 py-4 font-bold">% ganancia</th>
                 <th className="px-5 py-4 font-bold">Precio final</th>
                 <th className="px-5 py-4 font-bold">Estado</th>
-                <th className="px-5 py-4 font-bold">Accion</th>
+                <th className="px-5 py-4 font-bold">Acción</th>
               </tr>
             </thead>
 

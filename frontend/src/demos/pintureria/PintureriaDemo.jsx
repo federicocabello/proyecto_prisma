@@ -14,11 +14,11 @@ const menuItems = [
   { id: "productos", label: "Productos", detail: "Pinturas, colores, litros, accesorios y stock" },
   { id: "ventas", label: "Ventas", detail: "Control de caja y ventas del mostrador" },
   { id: "mezclas", label: "Mezclas", detail: "Pedidos de color preparados o pendientes" },
-  { id: "faltantes", label: "Faltantes", detail: "Productos y colores que necesitan reposicion" },
+  { id: "faltantes", label: "Faltantes", detail: "Productos y colores que necesitan reposición" },
   { id: "presupuestos", label: "Presupuestos", detail: "Calcular pintura por ambiente y aplicar descuentos" },
   { id: "pedidos", label: "Pedidos", detail: "Encargos, entregas y presupuestos aceptados" },
   { id: "proveedores", label: "Proveedores", detail: "Marcas, costos y cuentas pendientes" },
-  { id: "reportes", label: "Reportes", detail: "Ventas, ganancias y productos mas vendidos" },
+  { id: "reportes", label: "Reportes", detail: "Ventas, ganancias y productos más vendidos" },
 ];
 
 const initialProducts = [
@@ -26,26 +26,26 @@ const initialProducts = [
   { id: 2, name: "Latex interior gris perla", brand: "Sinteplast", category: "Interior", color: "Gris perla", finish: "Mate", liters: "10L", stock: 4, minStock: 6, price: 28500, cost: 19100 },
   { id: 3, name: "Esmalte sintetico negro", brand: "Sherwin", category: "Esmaltes", color: "Negro", finish: "Brillante", liters: "4L", stock: 7, minStock: 4, price: 31800, cost: 21300 },
   { id: 4, name: "Impermeabilizante rojo teja", brand: "Plavicon", category: "Exterior", color: "Rojo teja", finish: "Satinado", liters: "20L", stock: 3, minStock: 5, price: 61500, cost: 43200 },
-  { id: 5, name: "Enduido plastico", brand: "Tersuave", category: "Preparacion", color: "Blanco", finish: "Base", liters: "10L", stock: 2, minStock: 8, price: 18700, cost: 11900 },
+  { id: 5, name: "Enduido plástico", brand: "Tersuave", category: "Preparación", color: "Blanco", finish: "Base", liters: "10L", stock: 2, minStock: 8, price: 18700, cost: 11900 },
   { id: 6, name: "Rodillo antigota", brand: "Atlas", category: "Accesorios", color: "N/A", finish: "Accesorio", liters: "Unidad", stock: 35, minStock: 10, price: 6900, cost: 3900 },
   { id: 7, name: "Pincel profesional 2", brand: "El Galgo", category: "Accesorios", color: "N/A", finish: "Accesorio", liters: "Unidad", stock: 18, minStock: 8, price: 4200, cost: 2400 },
 ];
 
 const initialClients = [
-  { id: 1, name: "Laura Mendez", phone: "2604 330 982", type: "Particular", debt: 0 },
-  { id: 2, name: "Pintor Matias", phone: "2604 661 205", type: "Profesional", debt: 86500 },
+  { id: 1, name: "Laura Méndez", phone: "2604 330 982", type: "Particular", debt: 0 },
+  { id: 2, name: "Pintor Matías", phone: "2604 661 205", type: "Profesional", debt: 86500 },
   { id: 3, name: "Obra Barrio Norte", phone: "2604 812 430", type: "Obra", debt: 540000 },
 ];
 
 const initialSales = [
-  { id: "PV-1101", customer: "Laura Mendez", total: 210000, cost: 141000, method: "Transferencia", status: "Pagado", day: "Lun", items: "Latex interior y rodillos" },
-  { id: "PV-1102", customer: "Pintor Matias", total: 86500, cost: 57200, method: "Efectivo", status: "Pagado", day: "Mar", items: "Esmalte y pinceles" },
+  { id: "PV-1101", customer: "Laura Méndez", total: 210000, cost: 141000, method: "Transferencia", status: "Pagado", day: "Lun", items: "Latex interior y rodillos" },
+  { id: "PV-1102", customer: "Pintor Matías", total: 86500, cost: 57200, method: "Efectivo", status: "Pagado", day: "Mar", items: "Esmalte y pinceles" },
   { id: "PV-1103", customer: "Obra Barrio Norte", total: 540000, cost: 372000, method: "Cuenta corriente", status: "Pendiente", day: "Jue", items: "Impermeabilizante y latex" },
 ];
 
 const initialMixes = [
-  { id: "MX-31", customer: "Laura Mendez", color: "Arena suave", base: "Latex interior blanco", liters: "20L", status: "Preparado" },
-  { id: "MX-32", customer: "Pintor Matias", color: "Verde olivo", base: "Latex interior blanco", liters: "10L", status: "Pendiente" },
+  { id: "MX-31", customer: "Laura Méndez", color: "Arena suave", base: "Latex interior blanco", liters: "20L", status: "Preparado" },
+  { id: "MX-32", customer: "Pintor Matías", color: "Verde olivo", base: "Latex interior blanco", liters: "10L", status: "Pendiente" },
 ];
 
 const initialSuppliers = [
@@ -64,14 +64,14 @@ function PintureriaDemo() {
   const [quotes, setQuotes] = useState([]);
   const [orders, setOrders] = useState([
     { id: "PP-210", customer: "Obra Barrio Norte", detail: "Pintura exterior completa", status: "Preparando", total: 540000 },
-    { id: "PP-211", customer: "Pintor Matias", detail: "Color verde olivo 10L", status: "Pendiente", total: 86500 },
+    { id: "PP-211", customer: "Pintor Matías", detail: "Color verde olivo 10L", status: "Pendiente", total: 86500 },
   ]);
   return (
     <main className="min-h-screen bg-slate-100">
       <aside className="fixed left-0 top-0 hidden h-screen w-72 overflow-y-auto border-r border-slate-200 bg-[#07111F] p-6 pb-36 text-white lg:block">
         <Link to="/" className="cursor-pointer block">
           <h1 className="text-2xl font-black">Proyecto Prisma</h1>
-          <p className="mt-1 text-sm text-slate-400">Demo Pintureria</p>
+          <p className="mt-1 text-sm text-slate-400">Demo Pinturería</p>
         </Link>
 
         <nav className="mt-8 space-y-2">
@@ -94,7 +94,7 @@ function PintureriaDemo() {
         <div className="absolute bottom-6 left-6 right-6 rounded-2xl bg-white/10 p-4">
           <p className="text-sm font-bold text-[#00D38E]">Demo activa</p>
           <p className="mt-1 text-xs leading-5 text-slate-400">
-            Ejemplo visual de un sistema para pintureria, con datos temporales.
+            Ejemplo visual de un sistema para pinturería, con datos temporales.
           </p>
         </div>
       </aside>
@@ -104,7 +104,7 @@ function PintureriaDemo() {
           <div className="mb-6 flex items-center justify-between gap-3 lg:hidden">
             <div className="min-w-0">
               <h1 className="break-words text-xl font-black text-slate-950">
-                Demo Pintureria
+                Demo Pinturería
               </h1>
               <p className="text-sm text-slate-500">Proyecto Prisma</p>
             </div>
@@ -201,7 +201,7 @@ function PintureriaDemo() {
 
 function PintureriaHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de pintureria y quiero un sistema asi para mi negocio."
+    "Hola Federico, vi el demo de pinturería y quiero un sistema así para mi negocio."
   );
 
   return (
@@ -210,7 +210,7 @@ function PintureriaHeader() {
         <div>
           <p className="font-bold text-[#00D38E]">Sistema demo</p>
           <h2 className="mt-2 text-3xl font-black text-slate-950 md:text-4xl">
-            Pintureria Prisma
+            Pinturería Prisma
           </h2>
           <p className="mt-3 max-w-2xl leading-7 text-slate-600">
             Control de pinturas, colores, litros, stock, mezclas, ventas, presupuestos y pedidos.
@@ -316,7 +316,7 @@ function PaintProducts({ products, setProducts, compact = false }) {
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Productos e inventario</h3>
         <p className="mt-1 text-sm text-slate-500">
-          Busca por producto, marca, color o categoria.
+          Buscá por producto, marca, color o categoría.
         </p>
       </div>
 
@@ -325,17 +325,17 @@ function PaintProducts({ products, setProducts, compact = false }) {
           <input value={form.name} onChange={(event) => updateForm("name", event.target.value)} placeholder="Producto" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2" />
           <input value={form.brand} onChange={(event) => updateForm("brand", event.target.value)} placeholder="Marca" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
           <input value={form.color} onChange={(event) => updateForm("color", event.target.value)} placeholder="Color" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
-          <input value={form.finish} onChange={(event) => updateForm("finish", event.target.value)} placeholder="Terminacion" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+          <input value={form.finish} onChange={(event) => updateForm("finish", event.target.value)} placeholder="Terminación" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
           <select value={form.category} onChange={(event) => updateForm("category", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]">
             <option>Interior</option>
             <option>Exterior</option>
             <option>Esmaltes</option>
-            <option>Preparacion</option>
+            <option>Preparación</option>
             <option>Accesorios</option>
           </select>
           <input value={form.liters} onChange={(event) => updateForm("liters", event.target.value)} placeholder="Litros / unidad" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
           <input type="number" value={form.stock} onChange={(event) => updateForm("stock", event.target.value)} placeholder="Stock" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
-          <input type="number" value={form.minStock} onChange={(event) => updateForm("minStock", event.target.value)} placeholder="Minimo" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+          <input type="number" value={form.minStock} onChange={(event) => updateForm("minStock", event.target.value)} placeholder="Mínimo" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
           <input type="number" value={form.price} onChange={(event) => updateForm("price", event.target.value)} placeholder="Precio venta" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
           <input type="number" value={form.cost} onChange={(event) => updateForm("cost", event.target.value)} placeholder="Costo" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
           <button className="cursor-pointer rounded-2xl bg-slate-950 px-5 py-3 text-sm font-bold text-white hover:bg-[#00D38E] hover:text-[#07111F] lg:col-span-5 lg:w-fit">
@@ -348,7 +348,7 @@ function PaintProducts({ products, setProducts, compact = false }) {
         type="search"
         value={search}
         onChange={(event) => setSearch(event.target.value)}
-        placeholder="Buscar pintura, color, marca o categoria"
+        placeholder="Buscar pintura, color, marca o categoría"
         className="mb-5 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-700 outline-none transition focus:border-[#00D38E] focus:bg-white"
       />
 
@@ -481,7 +481,7 @@ function PaintSales({ sales, setSales, products, setProducts, clients, compact =
           {compact ? "Ventas recientes" : "Ventas"}
         </h3>
         <p className="mt-1 text-sm text-slate-500">
-          Registra ventas y descuenta stock de forma temporal.
+          Registrá ventas y descuenta stock de forma temporal.
         </p>
       </div>
 
@@ -564,7 +564,7 @@ function PaintMixes({ mixes, setMixes, products, clients }) {
     <section className="rounded-3xl bg-white p-4 shadow-sm sm:p-6">
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Mezclas de color</h3>
-        <p className="mt-1 text-sm text-slate-500">Registra colores pedidos y marca cuando estan preparados.</p>
+        <p className="mt-1 text-sm text-slate-500">Registrá colores pedidos y marcá cuando están preparados.</p>
       </div>
       <form onSubmit={addMix} className="mb-6 grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 lg:grid-cols-5">
         <select value={form.customer} onChange={(event) => updateForm("customer", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]">
@@ -612,7 +612,7 @@ function PaintMissing({ products, setProducts }) {
     <section className="rounded-3xl bg-white p-4 shadow-sm sm:p-6">
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Faltantes</h3>
-        <p className="mt-1 text-sm text-slate-500">Colores, bases o accesorios que necesitan reposicion.</p>
+        <p className="mt-1 text-sm text-slate-500">Colores, bases o accesorios que necesitan reposición.</p>
       </div>
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {missing.map((product) => (
@@ -625,12 +625,12 @@ function PaintMissing({ products, setProducts }) {
                 <p className="font-black text-slate-950">{product.stock}</p>
               </div>
               <div className="rounded-xl bg-white p-3">
-                <p className="text-xs text-slate-500">Minimo</p>
+                <p className="text-xs text-slate-500">Mínimo</p>
                 <p className="font-black text-slate-950">{product.minStock}</p>
               </div>
             </div>
             <button type="button" onClick={() => restock(product.id)} className="cursor-pointer mt-4 w-full rounded-xl bg-slate-950 px-4 py-2 text-sm font-bold text-white hover:bg-[#00D38E] hover:text-[#07111F]">
-              Simular reposicion
+              Simular reposición
             </button>
           </article>
         ))}
@@ -773,7 +773,7 @@ function PaintSuppliers({ suppliers, setSuppliers }) {
             <div className="mt-4 rounded-xl bg-slate-50 p-3">
               <p className="text-xs font-bold text-slate-500">Cuenta pendiente</p>
               <p className={supplier.balance > 0 ? "mt-1 text-xl font-black text-amber-700" : "mt-1 text-xl font-black text-emerald-700"}>
-                {supplier.balance > 0 ? currency.format(supplier.balance) : "Al dia"}
+                {supplier.balance > 0 ? currency.format(supplier.balance) : "Al día"}
               </p>
               {supplier.balance > 0 && (
                 <button type="button" onClick={() => clearBalance(supplier.id)} className="cursor-pointer mt-3 rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-slate-700 hover:bg-slate-100">
@@ -818,8 +818,8 @@ function PaintReports({ sales, products, quotes, mixes }) {
         <ReportCard label="Presupuestos" value={quotes.length + mixes.length} />
       </div>
       <div className="grid gap-4 xl:grid-cols-2">
-        <ChartBox title="Ventas por dia" data={daily} valueKey="sales" />
-        <ChartBox title="Ganancias por dia" data={daily} valueKey="profit" dark />
+        <ChartBox title="Ventas por día" data={daily} valueKey="sales" />
+        <ChartBox title="Ganancias por día" data={daily} valueKey="profit" dark />
       </div>
     </section>
   );

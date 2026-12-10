@@ -105,21 +105,27 @@ body {
   }
 }
 
-@keyframes footerCardFloat {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-6px);
-  }
-}
-
 .footer-scan-line {
   animation: footerScanLine 5s ease-in-out infinite;
 }
 
+@keyframes footerCardBorder {
+  0%, 100% {
+    border-color: rgba(0, 211, 142, 0.18);
+  }
+  50% {
+    border-color: rgba(0, 211, 142, 0.38);
+  }
+}
+
 .footer-contact-card {
-  animation: footerCardFloat 6s ease-in-out infinite;
+  animation: footerCardBorder 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-contact-card {
+    animation: none;
+  }
 }
 
 .footer-mini-card:hover {

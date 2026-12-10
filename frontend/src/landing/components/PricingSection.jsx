@@ -1,77 +1,55 @@
 const plans = [
   {
-    name: "Agente Automatizado",
-    price: "$49.000",
+    name: "Asistente o microapp",
+    price: "Desde $49.000",
     period: "/ mes",
     description:
-      "Ideal para negocios que reciben muchas consultas y necesitan responder rápido sin perder oportunidades.",
-    badge: "Atención automática",
+      "Para empezar resolviendo una sola cosa: responder consultas, tomar turnos, recibir pedidos o armar presupuestos.",
+    badge: "Para empezar",
     featured: false,
     features: [
-      "Abonás y queda listo para usar",
-      "Bot de respuestas para consultas frecuentes",
-      "Atención inicial de clientes",
-      "Captura de nombre, teléfono y necesidad",
-      "Respuestas adaptadas al negocio",
+      "Agente que responde consultas y toma datos",
+      "O una microapp: turnos, catálogo con pedidos o presupuestos",
+      "Respuestas y diseño adaptados al negocio",
       "Derivación a una persona cuando sea necesario",
       "Configuración inicial incluida",
       "Atención personalizada mensual",
     ],
   },
   {
-    name: "Sistema Web",
+    name: "Página web",
     price: "$99.000",
     period: "/ mes",
     description:
-      "Para negocios que necesitan organizar clientes, turnos, pagos, inventario o procesos internos.",
-    badge: "Más solicitado",
-    featured: true,
+      "Una página clara y profesional, con un asistente IA que responde las consultas de tus clientes.",
+    badge: "Tu negocio en internet",
+    featured: false,
     features: [
-      "Abonás y queda listo para usar",
-      "Sistema web personalizado",
-      "Panel administrativo privado",
-      "Hosting, base de datos y acceso",
-      "Diseño adaptado al negocio",
-      "Soporte y mantenimiento básico",
-      "Atención personalizada mensual",
-      "Configuración inicial incluida",
+      "Asistente IA incluido para responder consultas",
+      "Dominio o subdominio incluido",
+      "Hosting y configuración inicial",
+      "Diseño adaptado a tu negocio",
+      "Secciones para servicios, horarios y ubicación",
+      "Alta del negocio en Google",
+      "Botón directo a WhatsApp o redes",
+      "Mantenimiento mensual incluido",
     ],
   },
   {
-    name: "Sistema + Agente Automatizado",
-    price: "$139.000",
+    name: "Sistema completo",
+    price: "$149.000",
     period: "/ mes",
     description:
-      "La opción más completa para administrar el negocio y automatizar la atención de consultas.",
+      "El sistema de tu negocio con agentes automatizados para administrar todo y atender consultas en un solo lugar.",
     badge: "Completo",
-    featured: false,
+    featured: true,
     features: [
-      "Abonás y queda listo para usar",
-      "Todo lo del Sistema Web",
-      "Agente automatizado para consultas",
-      "Bot para WhatsApp o canales digitales",
-      "Captura de clientes interesados",
+      "Sistema web personalizado para tu rubro",
+      "Panel administrativo privado",
+      "Hosting, base de datos y acceso",
+      "Agentes automatizados para WhatsApp o canales digitales",
       "Integración entre consultas y sistema",
-      "Soporte prioritario",
-      "Atención personalizada mensual",
-    ],
-  },
-  {
-    name: "Prisma Pro",
-    price: "A medida",
-    period: "",
-    description:
-      "Para clientes que necesitan un sistema más grande, módulos especiales o integraciones avanzadas.",
-    badge: "Avanzado",
-    featured: false,
-    features: [
-      "Implementación lista para trabajar",
-      "Sistema avanzado personalizado",
-      "Módulos especiales según el negocio",
-      "Reportes personalizados",
-      "Automatizaciones avanzadas",
-      "Integraciones externas",
-      "Múltiples usuarios y permisos",
+      "Soporte y mantenimiento prioritario",
       "Atención personalizada mensual",
     ],
   },
@@ -79,35 +57,35 @@ const plans = [
 
 function PricingSection() {
   return (
-    <section id="planes" className="bg-[#07111F] px-5 py-20 md:px-6">
+    <section id="planes" className="bg-white px-5 py-20 text-slate-900 md:px-6">
       <div className="mx-auto max-w-7xl">
         <div className="max-w-3xl">
           <p className="font-bold text-[#00D38E]">
             Planes de desarrollo
           </p>
 
-          <h2 className="mt-3 text-3xl font-black text-white md:text-5xl">
+          <h2 className="mt-3 text-3xl font-black md:text-5xl">
             Elegí qué herramienta querés sumar a tu negocio.
           </h2>
 
-          <p className="mt-5 text-lg leading-8 text-slate-400">
-            Desarrollamos sistemas web, agentes automatizados o soluciones
-            completas con configuración, soporte y mantenimiento incluidos.
+          <p className="mt-5 text-lg leading-8 text-slate-600">
+            Desarrollamos agentes, microapps, páginas web y sistemas completos,
+            con configuración, soporte y mantenimiento incluidos.
           </p>
         </div>
 
         <div className="mt-8 rounded-3xl border border-[#00D38E]/30 bg-[#00D38E]/10 p-6">
           <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <div>
-              <p className="text-sm font-black uppercase tracking-[0.25em] text-[#00D38E]">
+              <p className="text-sm font-black uppercase tracking-[0.25em] text-emerald-600">
                 Prueba gratis
               </p>
 
-              <h3 className="mt-2 text-2xl font-black text-white">
+              <h3 className="mt-2 text-2xl font-black text-slate-950">
                 Probá una versión funcional antes de contratar
               </h3>
 
-              <p className="mt-2 max-w-3xl leading-7 text-slate-300">
+              <p className="mt-2 max-w-3xl leading-7 text-slate-600">
                 Vemos tu caso, preparamos una demo y te mostramos cómo podría
                 funcionar en tu negocio.
               </p>
@@ -122,19 +100,25 @@ function PricingSection() {
           </div>
         </div>
 
-        <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-4">
+        <div className="mt-12 grid items-stretch gap-6 md:grid-cols-2 lg:grid-cols-3">
           {plans.map((plan) => (
             <article
               key={plan.name}
               className={`relative flex h-full flex-col rounded-3xl border p-6 transition hover:-translate-y-2 ${plan.featured
-                  ? "border-[#00D38E] bg-white text-slate-950 shadow-2xl shadow-[#00D38E]/10"
-                  : "border-white/10 bg-white/5 text-white hover:border-[#00D38E]/40"
+                  ? "border-2 border-[#00D38E] bg-[#07111F] text-white shadow-2xl shadow-[#00D38E]/30 ring-4 ring-[#00D38E]/15 lg:-my-4 lg:py-10"
+                  : "border-slate-200 bg-slate-50 text-slate-950 hover:border-[#00D38E]/60"
                 }`}
             >
+              {plan.featured && (
+                <span className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#00D38E] px-5 py-2 text-xs font-black uppercase tracking-[0.18em] text-[#07111F] shadow-lg shadow-[#00D38E]/40">
+                  ⭐ Recomendado
+                </span>
+              )}
+
               <span
-                className={`inline-flex rounded-full px-3 py-1 text-xs font-black ${plan.featured
+                className={`inline-flex w-fit rounded-full px-3 py-1 text-xs font-black ${plan.featured
                     ? "bg-[#00D38E] text-[#07111F]"
-                    : "bg-[#00D38E]/10 text-[#00D38E]"
+                    : "bg-[#00D38E]/15 text-emerald-700"
                   }`}
               >
                 {plan.badge}
@@ -145,7 +129,7 @@ function PricingSection() {
               </h3>
 
               <p
-                className={`mt-3 min-h-18 text-sm leading-6 ${plan.featured ? "text-slate-600" : "text-slate-400"
+                className={`mt-3 min-h-18 text-sm leading-6 ${plan.featured ? "text-slate-300" : "text-slate-600"
                   }`}
               >
                 {plan.description}
@@ -157,7 +141,7 @@ function PricingSection() {
                 </p>
 
                 <p
-                  className={`pb-1 text-sm font-semibold ${plan.featured ? "text-slate-500" : "text-slate-400"
+                  className={`pb-1 text-sm font-semibold ${plan.featured ? "text-slate-400" : "text-slate-500"
                     }`}
                 >
                   {plan.period}
@@ -165,7 +149,7 @@ function PricingSection() {
               </div>
 
               <div
-                className={`mt-6 h-px ${plan.featured ? "bg-slate-200" : "bg-white/10"
+                className={`mt-6 h-px ${plan.featured ? "bg-white/10" : "bg-slate-200"
                   }`}
               />
 
@@ -177,7 +161,7 @@ function PricingSection() {
                     </span>
 
                     <span
-                      className={plan.featured ? "text-slate-700" : "text-slate-300"}
+                      className={plan.featured ? "text-slate-200" : "text-slate-700"}
                     >
                       {feature}
                     </span>
@@ -189,8 +173,8 @@ function PricingSection() {
                 <a
                   href="#contacto"
                   className={`block rounded-2xl px-5 py-3 text-center text-sm font-black transition ${plan.featured
-                      ? "bg-slate-950 text-white hover:bg-[#00D38E] hover:text-[#07111F]"
-                      : "bg-[#00D38E] text-[#07111F] hover:bg-emerald-300"
+                      ? "bg-[#00D38E] text-[#07111F] hover:bg-emerald-300"
+                      : "bg-slate-950 text-white hover:bg-[#00D38E] hover:text-[#07111F]"
                     }`}
                 >
                   Consultar este plan
@@ -200,54 +184,65 @@ function PricingSection() {
           ))}
         </div>
 
-        <div className="mt-12 rounded-3xl border border-white/10 bg-white/5 p-6">
+        <div className="mt-12 rounded-3xl border border-slate-200 bg-slate-50 p-6">
           <div className="max-w-3xl">
             <p className="font-bold text-[#00D38E]">
               Adicionales disponibles
             </p>
 
-            <h3 className="mt-3 text-2xl font-black text-white md:text-3xl">
+            <h3 className="mt-3 text-2xl font-black text-slate-950 md:text-3xl">
               Funciones extra para sistemas más completos.
             </h3>
 
-            <p className="mt-3 leading-7 text-slate-400">
+            <p className="mt-3 leading-7 text-slate-600">
               Algunos negocios necesitan funciones especiales según su público, zona o
               forma de trabajo. Estos adicionales se cotizan según el alcance del
               proyecto.
             </p>
           </div>
 
-          <div className="mt-6 grid gap-4 md:grid-cols-3">
-            <div className="rounded-3xl border border-white/10 bg-[#07111F] p-5">
+          <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+            <div className="rounded-3xl border border-slate-200 bg-white p-5">
               <p className="text-2xl">🌎</p>
-              <h4 className="mt-3 font-black text-white">
+              <h4 className="mt-3 font-black text-slate-950">
                 Sistema multiidioma
               </h4>
-              <p className="mt-2 text-sm leading-6 text-slate-400">
+              <p className="mt-2 text-sm leading-6 text-slate-600">
                 Ideal para negocios que atienden clientes en español, inglés u otros
                 idiomas.
               </p>
             </div>
 
-            <div className="rounded-3xl border border-white/10 bg-[#07111F] p-5">
+            <div className="rounded-3xl border border-slate-200 bg-white p-5">
               <p className="text-2xl">🌗</p>
-              <h4 className="mt-3 font-black text-white">
+              <h4 className="mt-3 font-black text-slate-950">
                 Tema claro / oscuro
               </h4>
-              <p className="mt-2 text-sm leading-6 text-slate-400">
+              <p className="mt-2 text-sm leading-6 text-slate-600">
                 Permite que el usuario cambie la apariencia del sistema según su
                 preferencia.
               </p>
             </div>
 
-            <div className="rounded-3xl border border-white/10 bg-[#07111F] p-5">
+            <div className="rounded-3xl border border-slate-200 bg-white p-5">
               <p className="text-2xl">⚙️</p>
-              <h4 className="mt-3 font-black text-white">
+              <h4 className="mt-3 font-black text-slate-950">
                 Módulos personalizados
               </h4>
-              <p className="mt-2 text-sm leading-6 text-slate-400">
+              <p className="mt-2 text-sm leading-6 text-slate-600">
                 Lector de códigos de barra, generación de facturas, PDFs,
                 reportes, integraciones o funciones propias del negocio.
+              </p>
+            </div>
+
+            <div className="rounded-3xl border border-slate-200 bg-white p-5">
+              <p className="text-2xl">📱</p>
+              <h4 className="mt-3 font-black text-slate-950">
+                Manejo de redes sociales
+              </h4>
+              <p className="mt-2 text-sm leading-6 text-slate-600">
+                Nos encargamos de tus redes como community manager: publicaciones,
+                reels, historias y respuesta a los mensajes de tus clientes.
               </p>
             </div>
           </div>

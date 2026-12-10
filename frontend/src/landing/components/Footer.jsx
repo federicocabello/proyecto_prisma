@@ -1,7 +1,11 @@
 import usFlag from "flag-icons/flags/4x3/us.svg";
 import arFlag from "flag-icons/flags/4x3/ar.svg";
 
+// Año en que Federico empezó a trabajar como ingeniero de software: la experiencia se calcula sola cada año.
+const INICIO_EXPERIENCIA = 2022;
+
 function Footer() {
+  const experiencia = new Date().getFullYear() - INICIO_EXPERIENCIA;
 
   return (
     <footer
@@ -53,7 +57,7 @@ function Footer() {
                 </span>
                 <div className="min-w-0">
                   <p className="font-black text-white">
-                    +3 años con empresas de EE.UU.
+                    +{experiencia} años con empresas de EE.UU.
                   </p>
                   <p className="text-sm text-slate-400">
                     Actualmente trabajo en sistemas de compañías internacionales.
@@ -69,7 +73,7 @@ function Footer() {
                 </span>
                 <div className="min-w-0">
                   <p className="font-black text-white">
-                    +3 años freelance
+                    +{experiencia} años freelance
                   </p>
                   <p className="text-sm text-slate-400">
                     Diversidad de proyectos con distintas empresas de sudamérica.
@@ -106,11 +110,14 @@ function Footer() {
                 </span>
               </div>
 
-              <div>
-                <p className="text-sm font-bold text-[#00D38E]">
-                  Ingeniero de software
+              <div className="min-w-0">
+                <p className="bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-500 bg-clip-text text-base font-black text-transparent">
+                  Ingeniero de Software
                 </p>
-                <p className="text-sm text-slate-400">
+                <p className="mt-1 inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-amber-300/50 bg-amber-400/15 px-2.5 py-1 text-[11px] sm:text-xs font-black text-amber-300 shadow-md shadow-amber-400/20">
+                  🏆 +{experiencia} años de experiencia
+                </p>
+                <p className="mt-2 text-sm text-slate-400">
                   Desarrollo · Automatización • Marketing
                 </p>
               </div>

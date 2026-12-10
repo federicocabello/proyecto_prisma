@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 function FerreteriaHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de ferreteria y quiero un sistema asi para mi negocio."
+    "Hola Federico, vi el demo de ferretería y quiero un sistema así para mi negocio."
   );
 
   return (

@@ -20,7 +20,7 @@ const menuItems = [
 ];
 
 const initialServices = [
-  { id: 1, name: "Corte clasico", duration: "30 min", price: 8500 },
+  { id: 1, name: "Corte clásico", duration: "30 min", price: 8500 },
   { id: 2, name: "Corte + barba", duration: "45 min", price: 12500 },
   { id: 3, name: "Fade", duration: "40 min", price: 10500 },
   { id: 4, name: "Perfilado de barba", duration: "25 min", price: 6500 },
@@ -28,21 +28,21 @@ const initialServices = [
 
 const initialBarbers = [
   { id: 1, name: "Leo", specialty: "Fade y cortes modernos", commission: 40 },
-  { id: 2, name: "Mauro", specialty: "Barba y corte clasico", commission: 35 },
+  { id: 2, name: "Mauro", specialty: "Barba y corte clásico", commission: 35 },
   { id: 3, name: "Tomi", specialty: "Diseños y perfilados", commission: 30 },
 ];
 
 const initialClients = [
-  { id: 1, name: "Juan Martinez", phone: "2604 110 238", visits: 6 },
-  { id: 2, name: "Pedro Gomez", phone: "2604 884 112", visits: 3 },
-  { id: 3, name: "Carlos Diaz", phone: "2604 402 903", visits: 8 },
+  { id: 1, name: "Juan Martínez", phone: "2604 110 238", visits: 6 },
+  { id: 2, name: "Pedro Gómez", phone: "2604 884 112", visits: 3 },
+  { id: 3, name: "Carlos Díaz", phone: "2604 402 903", visits: 8 },
 ];
 
 const initialAppointments = [
-  { id: "B-101", client: "Juan Martinez", date: "Hoy", time: "09:00", service: "Corte clasico", barber: "Leo", total: 8500, status: "Completado", day: "Lun" },
-  { id: "B-102", client: "Pedro Gomez", date: "Hoy", time: "10:00", service: "Corte + barba", barber: "Mauro", total: 12500, status: "Completado", day: "Mar" },
-  { id: "B-103", client: "Carlos Diaz", date: "Hoy", time: "11:30", service: "Fade", barber: "Leo", total: 10500, status: "Proximo", day: "Mie" },
-  { id: "B-104", client: "Lucas Perez", date: "Hoy", time: "13:00", service: "Perfilado de barba", barber: "Mauro", total: 6500, status: "Pendiente", day: "Jue" },
+  { id: "B-101", client: "Juan Martínez", date: "Hoy", time: "09:00", service: "Corte clásico", barber: "Leo", total: 8500, status: "Completado", day: "Lun" },
+  { id: "B-102", client: "Pedro Gómez", date: "Hoy", time: "10:00", service: "Corte + barba", barber: "Mauro", total: 12500, status: "Completado", day: "Mar" },
+  { id: "B-103", client: "Carlos Díaz", date: "Hoy", time: "11:30", service: "Fade", barber: "Leo", total: 10500, status: "Próximo", day: "Mie" },
+  { id: "B-104", client: "Lucas Pérez", date: "Hoy", time: "13:00", service: "Perfilado de barba", barber: "Mauro", total: 6500, status: "Pendiente", day: "Jue" },
 ];
 
 function BarberiaDemo() {
@@ -57,7 +57,7 @@ function BarberiaDemo() {
       <aside className="fixed left-0 top-0 hidden h-screen w-72 overflow-y-auto border-r border-slate-200 bg-[#07111F] p-6 pb-36 text-white lg:block">
         <Link to="/" className="cursor-pointer block">
           <h1 className="text-2xl font-black">Proyecto Prisma</h1>
-          <p className="mt-1 text-sm text-slate-400">Demo Barberia</p>
+          <p className="mt-1 text-sm text-slate-400">Demo Barbería</p>
         </Link>
 
         <nav className="mt-8 space-y-2">
@@ -167,7 +167,7 @@ function MobileTop() {
   return (
     <div className="mb-6 flex items-center justify-between gap-3 lg:hidden">
       <div className="min-w-0">
-        <h1 className="break-words text-xl font-black text-slate-950">Demo Barberia</h1>
+        <h1 className="break-words text-xl font-black text-slate-950">Demo Barbería</h1>
         <p className="text-sm text-slate-500">Proyecto Prisma</p>
       </div>
       <Link to="/" className="cursor-pointer shrink-0 rounded-xl bg-slate-950 px-4 py-2 text-sm font-bold text-white">
@@ -179,7 +179,7 @@ function MobileTop() {
 
 function BarberiaHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de barberia y quiero un sistema asi para mi negocio."
+    "Hola Federico, vi el demo de barbería y quiero un sistema así para mi negocio."
   );
 
   return (
@@ -188,7 +188,7 @@ function BarberiaHeader() {
         <div>
           <p className="font-bold text-[#00D38E]">Sistema demo</p>
           <h2 className="mt-2 text-3xl font-black text-slate-950 md:text-4xl">
-            Barberia Prisma
+            Barbería Prisma
           </h2>
           <p className="mt-3 max-w-2xl leading-7 text-slate-600">
             Agenda turnos, organiza barberos, registra servicios y controla los ingresos diarios.
@@ -256,7 +256,7 @@ function QuickAppointment({ services, barbers, clients, setClients, setAppointme
     const knownClient = clients.some((client) => client.name === form.client.trim());
     if (!knownClient) {
       setClients((current) => [
-        { id: Date.now(), name: form.client.trim(), phone: form.phone || "Sin telefono", visits: 0 },
+        { id: Date.now(), name: form.client.trim(), phone: form.phone || "Sin teléfono", visits: 0 },
         ...current,
       ]);
     }
@@ -280,15 +280,15 @@ function QuickAppointment({ services, barbers, clients, setClients, setAppointme
   return (
     <section className="rounded-3xl bg-white p-4 shadow-sm sm:p-6">
       <div className="mb-6">
-        <h3 className="text-2xl font-black text-slate-950">Agendar turno rapido</h3>
+        <h3 className="text-2xl font-black text-slate-950">Agendar turno rápido</h3>
         <p className="mt-1 text-sm text-slate-500">
-          Carga un cliente, servicio, barbero y horario en segundos.
+          Cargá un cliente, servicio, barbero y horario en segundos.
         </p>
       </div>
 
       <form onSubmit={saveAppointment} className="grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 lg:grid-cols-6">
         <input value={form.client} onChange={(event) => updateForm("client", event.target.value)} placeholder="Cliente" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2" />
-        <input value={form.phone} onChange={(event) => updateForm("phone", event.target.value)} placeholder="Telefono nuevo cliente" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input value={form.phone} onChange={(event) => updateForm("phone", event.target.value)} placeholder="Teléfono nuevo cliente" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <select value={form.serviceId} onChange={(event) => updateForm("serviceId", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2">
           {services.map((item) => <option key={item.id} value={item.id}>{item.name} · {currency.format(item.price)}</option>)}
         </select>
@@ -299,7 +299,7 @@ function QuickAppointment({ services, barbers, clients, setClients, setAppointme
           <option>Hoy</option>
           <option>Mañana</option>
           <option>Viernes</option>
-          <option>Sabado</option>
+          <option>Sábado</option>
         </select>
         <input type="time" value={form.time} onChange={(event) => updateForm("time", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <div className="rounded-xl bg-white px-3 py-3 text-sm font-black text-slate-950 lg:col-span-2">
@@ -329,7 +329,7 @@ function AppointmentsList({ appointments, setAppointments, compact = false }) {
           {compact ? "Proximos turnos" : "Turnos registrados"}
         </h3>
         <p className="mt-1 text-sm text-slate-500">
-          Revisa horarios, servicios, barberos y estados.
+          Revisá horarios, servicios, barberos y estados.
         </p>
       </div>
 
@@ -374,12 +374,12 @@ function AppointmentsList({ appointments, setAppointments, compact = false }) {
 
 function statusClass(status) {
   if (status === "Completado") return "bg-[#00D38E]/10 text-emerald-700";
-  if (status === "Proximo") return "bg-sky-100 text-sky-700";
+  if (status === "Próximo") return "bg-sky-100 text-sky-700";
   return "bg-amber-100 text-amber-700";
 }
 
 function Agenda({ appointments }) {
-  const grouped = ["Hoy", "Mañana", "Viernes", "Sabado"].map((date) => ({
+  const grouped = ["Hoy", "Mañana", "Viernes", "Sábado"].map((date) => ({
     date,
     items: appointments.filter((item) => item.date === date),
   }));
@@ -428,7 +428,7 @@ function ServicesList({ services, setServices, compact = false }) {
       {!compact && (
         <form onSubmit={addService} className="mb-6 grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 md:grid-cols-4">
           <input value={form.name} onChange={(event) => setForm((current) => ({ ...current, name: event.target.value }))} placeholder="Servicio" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] md:col-span-2" />
-          <input value={form.duration} onChange={(event) => setForm((current) => ({ ...current, duration: event.target.value }))} placeholder="Duracion" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+          <input value={form.duration} onChange={(event) => setForm((current) => ({ ...current, duration: event.target.value }))} placeholder="Duración" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
           <input type="number" value={form.price} onChange={(event) => setForm((current) => ({ ...current, price: event.target.value }))} placeholder="Precio" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
           <button className="cursor-pointer rounded-2xl bg-slate-950 px-5 py-3 text-sm font-bold text-white hover:bg-[#00D38E] hover:text-[#07111F] md:col-span-4 md:w-fit">
             Agregar servicio
@@ -445,7 +445,7 @@ function ServicesList({ services, setServices, compact = false }) {
           >
             <div className="min-w-0">
               <p className="break-words font-black text-slate-950">{service.name}</p>
-              <p className="mt-1 text-sm text-slate-500">Duracion: {service.duration}</p>
+              <p className="mt-1 text-sm text-slate-500">Duración: {service.duration}</p>
             </div>
             <p className="shrink-0 text-xl font-black text-emerald-700 sm:text-right">
               {currency.format(service.price)}
@@ -463,7 +463,7 @@ function ClientsList({ clients, setClients }) {
     event.preventDefault();
     if (!form.name.trim()) return;
     setClients((current) => [
-      { id: Date.now(), name: form.name.trim(), phone: form.phone || "Sin telefono", visits: 0 },
+      { id: Date.now(), name: form.name.trim(), phone: form.phone || "Sin teléfono", visits: 0 },
       ...current,
     ]);
     setForm({ name: "", phone: "" });
@@ -474,7 +474,7 @@ function ClientsList({ clients, setClients }) {
       <h3 className="mb-6 text-2xl font-black text-slate-950">Clientes</h3>
       <form onSubmit={addClient} className="mb-6 grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 md:grid-cols-3">
         <input value={form.name} onChange={(event) => setForm((current) => ({ ...current, name: event.target.value }))} placeholder="Nombre" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
-        <input value={form.phone} onChange={(event) => setForm((current) => ({ ...current, phone: event.target.value }))} placeholder="Telefono" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input value={form.phone} onChange={(event) => setForm((current) => ({ ...current, phone: event.target.value }))} placeholder="Teléfono" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <button className="cursor-pointer rounded-2xl bg-slate-950 px-5 py-3 text-sm font-bold text-white hover:bg-[#00D38E] hover:text-[#07111F]">
           Agregar cliente
         </button>
@@ -510,7 +510,7 @@ function BarbersList({ barbers, setBarbers, appointments }) {
       <form onSubmit={addBarber} className="mb-6 grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 md:grid-cols-4">
         <input value={form.name} onChange={(event) => setForm((current) => ({ ...current, name: event.target.value }))} placeholder="Nombre" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <input value={form.specialty} onChange={(event) => setForm((current) => ({ ...current, specialty: event.target.value }))} placeholder="Especialidad" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] md:col-span-2" />
-        <input type="number" value={form.commission} onChange={(event) => setForm((current) => ({ ...current, commission: event.target.value }))} placeholder="Comision %" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input type="number" value={form.commission} onChange={(event) => setForm((current) => ({ ...current, commission: event.target.value }))} placeholder="Comisión %" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <button className="cursor-pointer rounded-2xl bg-slate-950 px-5 py-3 text-sm font-bold text-white hover:bg-[#00D38E] hover:text-[#07111F] md:col-span-4 md:w-fit">
           Agregar barbero
         </button>
@@ -558,14 +558,14 @@ function IncomeReports({ appointments }) {
     <section className="rounded-3xl bg-white p-4 shadow-sm sm:p-6">
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Ingresos</h3>
-        <p className="mt-1 text-sm text-slate-500">Resumen de servicios completados e ingresos por dia.</p>
+        <p className="mt-1 text-sm text-slate-500">Resumen de servicios completados e ingresos por día.</p>
       </div>
       <div className="mb-6 grid gap-4 md:grid-cols-3">
         <ReportCard label="Ingresos totales" value={currency.format(income)} accent />
         <ReportCard label="Servicios cobrados" value={appointments.filter((item) => item.status === "Completado").length} />
         <ReportCard label="Pendientes" value={appointments.filter((item) => item.status !== "Completado").length} />
       </div>
-      <ChartBox title="Ingresos por dia" data={daily} valueKey="income" />
+      <ChartBox title="Ingresos por día" data={daily} valueKey="income" />
     </section>
   );
 }

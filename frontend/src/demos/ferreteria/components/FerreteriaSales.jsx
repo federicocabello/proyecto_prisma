@@ -409,15 +409,15 @@ function FerreteriaSales({
 
           <div className="grid gap-4 xl:grid-cols-3">
             <article className="rounded-2xl border border-slate-200 bg-white p-5">
-              <p className="mb-4 font-black text-slate-950">Ventas del mes por dia</p>
+              <p className="mb-4 font-black text-slate-950">Ventas del mes por día</p>
               <BarChart data={monthDailyReports} valueKey="sales" />
             </article>
             <article className="rounded-2xl border border-slate-200 bg-white p-5">
-              <p className="mb-4 font-black text-slate-950">Costos del mes por dia</p>
+              <p className="mb-4 font-black text-slate-950">Costos del mes por día</p>
               <BarChart data={monthDailyReports} valueKey="cost" color="bg-red-500" />
             </article>
             <article className="rounded-2xl border border-slate-200 bg-white p-5">
-              <p className="mb-4 font-black text-slate-950">Ganancia del mes por dia</p>
+              <p className="mb-4 font-black text-slate-950">Ganancia del mes por día</p>
               <BarChart data={monthDailyReports} valueKey="profit" color="bg-slate-950" />
             </article>
           </div>
@@ -508,17 +508,17 @@ function FerreteriaSales({
 
         <div className="mb-6 grid gap-4 xl:grid-cols-2">
           <article className="rounded-2xl border border-slate-200 p-5">
-            <p className="mb-4 font-black text-slate-950">Ventas por dia</p>
+            <p className="mb-4 font-black text-slate-950">Ventas por día</p>
             <BarChart data={filteredDailyReports} valueKey="sales" />
           </article>
 
           <article className="rounded-2xl border border-slate-200 p-5">
-            <p className="mb-4 font-black text-slate-950">Costos por dia</p>
+            <p className="mb-4 font-black text-slate-950">Costos por día</p>
             <BarChart data={filteredDailyReports} valueKey="cost" color="bg-red-500" />
           </article>
 
           <article className="rounded-2xl border border-slate-200 p-5">
-            <p className="mb-4 font-black text-slate-950">Ganancia neta por dia</p>
+            <p className="mb-4 font-black text-slate-950">Ganancia neta por día</p>
             <BarChart data={filteredDailyReports} valueKey="profit" color="bg-slate-950" />
           </article>
 
@@ -530,7 +530,7 @@ function FerreteriaSales({
 
         <div className="mb-6 grid gap-4 xl:grid-cols-[0.9fr_1.1fr]">
           <article className="rounded-2xl border border-slate-200 p-5">
-            <p className="mb-4 font-black text-slate-950">Clientes con mas ventas</p>
+            <p className="mb-4 font-black text-slate-950">Clientes con más ventas</p>
             <DonutChart data={customerData} />
           </article>
 
@@ -650,14 +650,14 @@ function FerreteriaSales({
         <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
           <div>
             <h3 className="text-2xl font-black text-slate-950">
-              {quickOnly ? "Venta rapida" : view === "ventas" ? "Registrar ventas" : "Ventas recientes"}
+              {quickOnly ? "Venta rápida" : view === "ventas" ? "Registrar ventas" : "Ventas recientes"}
             </h3>
 
             <p className="mt-1 text-sm text-slate-500">
               {quickOnly
-                ? "Carga una venta de mostrador y descuenta stock al instante."
+                ? "Cargá una venta de mostrador y descuenta stock al instante."
                 : view === "resumen"
-                  ? "Por defecto ves las ventas de hoy. Elegi otra fecha para revisar movimientos anteriores."
+                  ? "Por defecto ves las ventas de hoy. Elegí otra fecha para revisar movimientos anteriores."
                   : "Vende directo de mostrador o asigna la venta a un cliente si hace falta."}
             </p>
           </div>
@@ -666,7 +666,7 @@ function FerreteriaSales({
             <div className="grid gap-2 rounded-2xl border border-slate-200 bg-slate-50 p-3 sm:min-w-72">
               <label className="grid gap-1">
                 <span className="px-1 text-xs font-black uppercase tracking-[0.12em] text-slate-500">
-                  Ver ventas del dia
+                  Ver ventas del día
                 </span>
                 <input
                   type="date"
@@ -699,7 +699,7 @@ function FerreteriaSales({
                   Total filtrado: {currency.format(visibleSalesTotal)}
                 </p>
                 <p className="font-bold text-slate-500">
-                  Total del dia: {currency.format(selectedDateTotal)}
+                  Total del día: {currency.format(selectedDateTotal)}
                 </p>
               </div>
             </div>

@@ -56,24 +56,6 @@ const demos = [
     path: "/demo/rentas",
     active: true,
   },
-  {
-    icon: "🛠️",
-    title: "Sistema para Servicios Técnicos",
-    description:
-      "Estamos preparando una nueva demo para este rubro.",
-    tag: "Próximamente",
-    path: "#",
-    active: false,
-  },
-  {
-    icon: "🍽️",
-    title: "Sistema para Restaurante",
-    description:
-      "Estamos preparando una nueva demo para este rubro.",
-    tag: "Próximamente",
-    path: "#",
-    active: false,
-  },
 ];
 
 function DemoSection() {

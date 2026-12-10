@@ -12,7 +12,7 @@ import FerreteriaMissing from "./components/FerreteriaMissing";
 import DemoNotice from "../components/DemoNotice";
 
 const menuItems = [
-  { id: "dashboard", label: "Mostrador", detail: "Venta rapida y movimientos del dia" },
+  { id: "dashboard", label: "Mostrador", detail: "Venta rápida y movimientos del día" },
   { id: "productos", label: "Productos", detail: "Lista completa, busqueda y control de stock" },
   { id: "ventas", label: "Ventas", detail: "Control de caja y movimientos diarios" },
   { id: "faltantes", label: "Faltantes", detail: "Productos con stock bajo o sin unidades" },
@@ -26,19 +26,19 @@ const menuItems = [
 
 const initialProducts = [
   { id: 1, name: "Martillo profesional", category: "Herramientas", stock: 24, minStock: 8, costPrice: 9800, profitPercent: 58, price: 15500 },
-  { id: 2, name: "Taladro electrico", category: "Herramientas electricas", stock: 6, minStock: 5, costPrice: 64200, profitPercent: 40, price: 89900 },
-  { id: 3, name: "Caja de tornillos", category: "Ferreteria general", stock: 42, minStock: 12, costPrice: 4800, profitPercent: 56, price: 7500 },
-  { id: 4, name: "Cinta metrica", category: "Medicion", stock: 3, minStock: 10, costPrice: 3600, profitPercent: 64, price: 5900 },
+  { id: 2, name: "Taladro eléctrico", category: "Herramientas electricas", stock: 6, minStock: 5, costPrice: 64200, profitPercent: 40, price: 89900 },
+  { id: 3, name: "Caja de tornillos", category: "Ferretería general", stock: 42, minStock: 12, costPrice: 4800, profitPercent: 56, price: 7500 },
+  { id: 4, name: "Cinta metrica", category: "Medición", stock: 3, minStock: 10, costPrice: 3600, profitPercent: 64, price: 5900 },
   { id: 5, name: "Disco de corte 115mm", category: "Herramientas electricas", stock: 18, minStock: 10, costPrice: 2100, profitPercent: 62, price: 3400 },
   { id: 6, name: "Llave francesa 10", category: "Herramientas", stock: 7, minStock: 6, costPrice: 8200, profitPercent: 56, price: 12800 },
-  { id: 7, name: "Tarugo plastico N8", category: "Ferreteria general", stock: 120, minStock: 50, costPrice: 45, profitPercent: 78, price: 80 },
+  { id: 7, name: "Tarugo plástico N8", category: "Ferretería general", stock: 120, minStock: 50, costPrice: 45, profitPercent: 78, price: 80 },
   { id: 8, name: "Pintura antioxido 1L", category: "Pinturas", stock: 5, minStock: 8, costPrice: 9800, profitPercent: 52, price: 14900 },
 ];
 
 const initialClients = [
   {
     id: 1,
-    name: "Carlos Perez",
+    name: "Carlos Pérez",
     phone: "2604 521 118",
     address: "Av. Mitre 1240",
     company: "",
@@ -49,10 +49,10 @@ const initialClients = [
   },
   {
     id: 2,
-    name: "Obra San Martin",
+    name: "Obra San Martín",
     phone: "2604 889 302",
-    address: "San Martin 820",
-    company: "Constructora San Martin",
+    address: "San Martín 820",
+    company: "Constructora San Martín",
     type: "Cuenta corriente",
     debt: 320750,
     notes: "Autoriza compras hasta $500.000 mensuales.",
@@ -82,9 +82,9 @@ const getSaleTime = (date = new Date()) =>
   date.toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit" });
 
 const initialSales = [
-  { id: "V-2041", customer: "Carlos Perez", total: 145500, cost: 97000, method: "Efectivo", status: "Pagado", date: "Hoy", dateISO: getInputDate(), time: "11:40", createdAt: `${getInputDate()}T11:40:00`, day: "Lun", items: "Herramientas y tornillos" },
-  { id: "V-2042", customer: "Maria Lopez", total: 89000, cost: 61000, method: "Tarjeta", status: "Pagado", date: "Hoy", dateISO: getInputDate(), time: "09:15", createdAt: `${getInputDate()}T09:15:00`, day: "Mar", items: "Pintura y rodillos" },
-  { id: "V-2043", customer: "Obra San Martin", total: 320750, cost: 221000, method: "Cuenta corriente", status: "Pendiente", date: "Ayer", dateISO: getInputDate(-1), time: "18:05", createdAt: `${getInputDate(-1)}T18:05:00`, day: "Mie", items: "Materiales electricos" },
+  { id: "V-2041", customer: "Carlos Pérez", total: 145500, cost: 97000, method: "Efectivo", status: "Pagado", date: "Hoy", dateISO: getInputDate(), time: "11:40", createdAt: `${getInputDate()}T11:40:00`, day: "Lun", items: "Herramientas y tornillos" },
+  { id: "V-2042", customer: "María López", total: 89000, cost: 61000, method: "Tarjeta", status: "Pagado", date: "Hoy", dateISO: getInputDate(), time: "09:15", createdAt: `${getInputDate()}T09:15:00`, day: "Mar", items: "Pintura y rodillos" },
+  { id: "V-2043", customer: "Obra San Martín", total: 320750, cost: 221000, method: "Cuenta corriente", status: "Pendiente", date: "Ayer", dateISO: getInputDate(-1), time: "18:05", createdAt: `${getInputDate(-1)}T18:05:00`, day: "Mie", items: "Materiales eléctricos" },
   { id: "V-2044", customer: "Metalurgica Norte", total: 188200, cost: 126000, method: "Cuenta corriente", status: "Vence pronto", date: "Lunes", dateISO: getInputDate(-3), time: "16:20", createdAt: `${getInputDate(-3)}T16:20:00`, day: "Jue", items: "Discos, mechas y llaves" },
 ];
 
@@ -95,7 +95,7 @@ const initialSuppliers = [
     phone: "2604 440 210",
     balance: 248000,
     products: [
-      { name: "Taladro electrico", cost: 64200 },
+      { name: "Taladro eléctrico", cost: 64200 },
       { name: "Disco de corte 115mm", cost: 2100 },
     ],
   },
@@ -106,12 +106,12 @@ const initialSuppliers = [
     balance: 87500,
     products: [
       { name: "Caja de tornillos", cost: 4800 },
-      { name: "Tarugo plastico N8", cost: 45 },
+      { name: "Tarugo plástico N8", cost: 45 },
     ],
   },
   {
     id: 3,
-    name: "Pintureria Base",
+    name: "Pinturería Base",
     phone: "2604 902 531",
     balance: 0,
     products: [
@@ -129,8 +129,8 @@ function FerreteriaDemo() {
   const [suppliers, setSuppliers] = useState(initialSuppliers);
   const [quotes, setQuotes] = useState([]);
   const [orders, setOrders] = useState([
-    { id: "P-104", customer: "Obra San Martin", detail: "Entrega de materiales electricos", status: "Preparando", total: 320750 },
-    { id: "P-105", customer: "Metalurgica Norte", detail: "Reposicion de discos y mechas", status: "Pendiente", total: 188200 },
+    { id: "P-104", customer: "Obra San Martín", detail: "Entrega de materiales eléctricos", status: "Preparando", total: 320750 },
+    { id: "P-105", customer: "Metalurgica Norte", detail: "Reposición de discos y mechas", status: "Pendiente", total: 188200 },
   ]);
   return (
     <main className="min-h-screen bg-slate-100">
@@ -537,7 +537,7 @@ function DashboardQuickSale({ products, setProducts, setSales, clients }) {
           Buscar producto y cargar venta
         </h3>
         <p className="mt-1 text-sm text-slate-500">
-          Busca por nombre, selecciona el producto, ajusta cantidad y precio, y armá la lista de venta.
+          Buscá por nombre, seleccioná el producto, ajustá cantidad y precio, y armá la lista de venta.
         </p>
       </div>
 

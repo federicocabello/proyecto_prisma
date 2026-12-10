@@ -60,7 +60,7 @@ function GrowthConsultingSection() {
                 </p>
 
                 <p className="mt-2 leading-7 text-slate-300">
-                  Ideal para<b> Prisma Pro</b>: donde sumamos
+                  Ideal para el<b> Sistema completo</b>: donde sumamos
                   marketing, métricas y reportes para saber qué cambiar, qué
                   medir y cómo tener más control del negocio.
                 </p>

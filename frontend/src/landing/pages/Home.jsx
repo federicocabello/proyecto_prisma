@@ -1,9 +1,9 @@
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import DemoSection from "../components/DemoSection";
+import MicroappsSection from "../components/MicroappsSection";
 import AIBotDemo from "../components/AIBotDemo";
 import PricingSection from "../components/PricingSection";
-import WebsiteSection from "../components/WebsiteSection";
 import GrowthConsultingSection from "../components/GrowthConsultingSection";
 import Footer from "../components/Footer";
 import FloatingSocials from "../components/FloatingSocials";
@@ -14,10 +14,10 @@ function Home() {
       <Navbar />
       <Hero />
       <DemoSection />
+      <MicroappsSection />
       <AIBotDemo />
-      <PricingSection />
-      <WebsiteSection />
       <GrowthConsultingSection />
+      <PricingSection />
       <Footer />
       <FloatingSocials />
     </main>

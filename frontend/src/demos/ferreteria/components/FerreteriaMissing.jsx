@@ -24,7 +24,7 @@ function FerreteriaMissing({ products, setProducts }) {
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Faltantes</h3>
         <p className="mt-1 text-sm text-slate-500">
-          Productos que necesitan reposicion para evitar perder ventas.
+          Productos que necesitan reposición para evitar perder ventas.
         </p>
       </div>
 
@@ -47,7 +47,7 @@ function FerreteriaMissing({ products, setProducts }) {
                 <p className="font-black text-slate-950">{product.stock}</p>
               </div>
               <div className="rounded-xl bg-white p-3">
-                <p className="text-xs text-slate-500">Minimo</p>
+                <p className="text-xs text-slate-500">Mínimo</p>
                 <p className="font-black text-slate-950">{product.minStock}</p>
               </div>
               <div className="rounded-xl bg-white p-3">
@@ -61,7 +61,7 @@ function FerreteriaMissing({ products, setProducts }) {
               onClick={() => addStock(product.id)}
               className="cursor-pointer mt-4 w-full rounded-xl bg-slate-950 px-4 py-2 text-sm font-bold text-white hover:bg-[#00D38E] hover:text-[#07111F]"
             >
-              Simular reposicion
+              Simular reposición
             </button>
           </article>
         ))}

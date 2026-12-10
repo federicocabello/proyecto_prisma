@@ -24,16 +24,16 @@ const menuItems = [
 ];
 
 const initialUnits = [
-  { id: 1, code: "A-101", address: "Av. Mitre 1200", type: "2 ambientes", monthlyRent: 280000, status: "Ocupado", tenant: "Laura Mendez", availableFrom: "Octubre", contractEnd: "30/09/2026" },
-  { id: 2, code: "B-204", address: "San Martin 840", type: "Monoambiente", monthlyRent: 190000, status: "Disponible", tenant: "", availableFrom: "Ahora", contractEnd: "-" },
-  { id: 3, code: "C-310", address: "Belgrano 515", type: "3 ambientes", monthlyRent: 360000, status: "Ocupado", tenant: "Carlos Diaz", availableFrom: "Enero", contractEnd: "31/12/2026" },
-  { id: 4, code: "D-012", address: "Las Heras 92", type: "Casa", monthlyRent: 420000, status: "Reservado", tenant: "Sofia Romero", availableFrom: "Julio", contractEnd: "30/06/2026" },
+  { id: 1, code: "A-101", address: "Av. Mitre 1200", type: "2 ambientes", monthlyRent: 280000, status: "Ocupado", tenant: "Laura Méndez", availableFrom: "Octubre", contractEnd: "30/09/2026" },
+  { id: 2, code: "B-204", address: "San Martín 840", type: "Monoambiente", monthlyRent: 190000, status: "Disponible", tenant: "", availableFrom: "Ahora", contractEnd: "-" },
+  { id: 3, code: "C-310", address: "Belgrano 515", type: "3 ambientes", monthlyRent: 360000, status: "Ocupado", tenant: "Carlos Díaz", availableFrom: "Enero", contractEnd: "31/12/2026" },
+  { id: 4, code: "D-012", address: "Las Heras 92", type: "Casa", monthlyRent: 420000, status: "Reservado", tenant: "Sofía Romero", availableFrom: "Julio", contractEnd: "30/06/2026" },
 ];
 
 const initialTenants = [
   {
     id: 1,
-    name: "Laura Mendez",
+    name: "Laura Méndez",
     phone: "2604 330 982",
     email: "laura.mendez@mail.com",
     unit: "A-101",
@@ -41,13 +41,13 @@ const initialTenants = [
     contractStart: "01/10/2025",
     contractEnd: "30/09/2026",
     guarantors: [
-      { name: "Marcos Mendez", phone: "2604 440 228", relation: "Hermano" },
+      { name: "Marcos Méndez", phone: "2604 440 228", relation: "Hermano" },
       { name: "Ana Ruiz", phone: "2604 887 113", relation: "Madre" },
     ],
   },
   {
     id: 2,
-    name: "Carlos Diaz",
+    name: "Carlos Díaz",
     phone: "2604 402 903",
     email: "carlos.diaz@mail.com",
     unit: "C-310",
@@ -55,13 +55,13 @@ const initialTenants = [
     contractStart: "01/01/2026",
     contractEnd: "31/12/2026",
     guarantors: [
-      { name: "Miguel Diaz", phone: "2604 901 300", relation: "Padre" },
-      { name: "Veronica Sosa", phone: "2604 122 840", relation: "Companera" },
+      { name: "Miguel Díaz", phone: "2604 901 300", relation: "Padre" },
+      { name: "Verónica Sosa", phone: "2604 122 840", relation: "Companera" },
     ],
   },
   {
     id: 3,
-    name: "Sofia Romero",
+    name: "Sofía Romero",
     phone: "2604 991 204",
     email: "sofia.romero@mail.com",
     unit: "D-012",
@@ -69,22 +69,22 @@ const initialTenants = [
     contractStart: "01/07/2025",
     contractEnd: "30/06/2026",
     guarantors: [
-      { name: "Martin Romero", phone: "2604 774 501", relation: "Padre" },
-      { name: "Lucia Ponce", phone: "2604 337 850", relation: "Tia" },
+      { name: "Martín Romero", phone: "2604 774 501", relation: "Padre" },
+      { name: "Lucía Ponce", phone: "2604 337 850", relation: "Tia" },
     ],
   },
 ];
 
 const initialPayments = [
-  { id: "ALQ-901", tenant: "Laura Mendez", unit: "A-101", month: "Junio", baseAmount: 280000, paid: true, paidAt: "08/06", method: "Transferencia" },
-  { id: "ALQ-902", tenant: "Carlos Diaz", unit: "C-310", month: "Junio", baseAmount: 360000, paid: false, paidAt: "-", method: "Pendiente" },
-  { id: "ALQ-903", tenant: "Sofia Romero", unit: "D-012", month: "Junio", baseAmount: 420000, paid: false, paidAt: "-", method: "Pendiente" },
+  { id: "ALQ-901", tenant: "Laura Méndez", unit: "A-101", month: "Junio", baseAmount: 280000, paid: true, paidAt: "08/06", method: "Transferencia" },
+  { id: "ALQ-902", tenant: "Carlos Díaz", unit: "C-310", month: "Junio", baseAmount: 360000, paid: false, paidAt: "-", method: "Pendiente" },
+  { id: "ALQ-903", tenant: "Sofía Romero", unit: "D-012", month: "Junio", baseAmount: 420000, paid: false, paidAt: "-", method: "Pendiente" },
 ];
 
 const initialDocuments = [
-  { id: "DOC-41", tenant: "Laura Mendez", type: "Contrato firmado", status: "Adjunto", due: "Completo" },
-  { id: "DOC-42", tenant: "Carlos Diaz", type: "DNI garante 2", status: "Pendiente", due: "Hoy" },
-  { id: "DOC-43", tenant: "Sofia Romero", type: "Recibo de sueldo", status: "Pendiente", due: "Viernes" },
+  { id: "DOC-41", tenant: "Laura Méndez", type: "Contrato firmado", status: "Adjunto", due: "Completo" },
+  { id: "DOC-42", tenant: "Carlos Díaz", type: "DNI garante 2", status: "Pendiente", due: "Hoy" },
+  { id: "DOC-43", tenant: "Sofía Romero", type: "Recibo de sueldo", status: "Pendiente", due: "Viernes" },
 ];
 
 const initialMaintenance = [
@@ -129,7 +129,7 @@ function RentasDemo() {
         <div className="absolute bottom-6 left-6 right-6 rounded-2xl bg-white/10 p-4">
           <p className="text-sm font-bold text-[#00D38E]">Regla de mora</p>
           <p className="mt-1 text-xs leading-5 text-slate-400">
-            El alquiler vence el dia 10. Luego suma 1% diario sobre el valor mensual.
+            El alquiler vence el día 10. Luego suma 1% diario sobre el valor mensual.
           </p>
         </div>
       </aside>
@@ -234,7 +234,7 @@ function MobileTop() {
 
 function RentasHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de alquileres y quiero un sistema asi para administrar propiedades."
+    "Hola Federico, vi el demo de alquileres y quiero un sistema así para administrar propiedades."
   );
 
   return (
@@ -317,7 +317,7 @@ function UnitsPanel({ units, setUnits, compact = false }) {
       {!compact && (
         <form onSubmit={addUnit} className="mb-6 grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 lg:grid-cols-6">
           <input value={form.code} onChange={(event) => updateForm("code", event.target.value)} placeholder="Unidad" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
-          <input value={form.address} onChange={(event) => updateForm("address", event.target.value)} placeholder="Direccion" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2" />
+          <input value={form.address} onChange={(event) => updateForm("address", event.target.value)} placeholder="Dirección" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2" />
           <input value={form.type} onChange={(event) => updateForm("type", event.target.value)} placeholder="Tipo" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
           <input type="number" value={form.monthlyRent} onChange={(event) => updateForm("monthlyRent", event.target.value)} placeholder="Alquiler mensual" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
           <select value={form.status} onChange={(event) => updateForm("status", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]">
@@ -381,7 +381,7 @@ function TenantsPanel({ tenants, setTenants, units }) {
       {
         id: Date.now(),
         name: form.name.trim(),
-        phone: form.phone || "Sin telefono",
+        phone: form.phone || "Sin teléfono",
         email: form.email || "Sin email",
         unit: form.unit,
         deposit: Number(form.deposit || 0),
@@ -400,23 +400,23 @@ function TenantsPanel({ tenants, setTenants, units }) {
     <section className="rounded-3xl bg-white p-4 shadow-sm sm:p-6">
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Inquilinos y garantes</h3>
-        <p className="mt-1 text-sm text-slate-500">Contacto del cliente, deposito y dos garantes asociados.</p>
+        <p className="mt-1 text-sm text-slate-500">Contacto del cliente, depósito y dos garantes asociados.</p>
       </div>
 
       <form onSubmit={addTenant} className="mb-6 grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 lg:grid-cols-6">
         <input value={form.name} onChange={(event) => updateForm("name", event.target.value)} placeholder="Inquilino" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2" />
-        <input value={form.phone} onChange={(event) => updateForm("phone", event.target.value)} placeholder="Telefono" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input value={form.phone} onChange={(event) => updateForm("phone", event.target.value)} placeholder="Teléfono" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <input value={form.email} onChange={(event) => updateForm("email", event.target.value)} placeholder="Email" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <select value={form.unit} onChange={(event) => updateForm("unit", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]">
           {units.map((unit) => <option key={unit.id}>{unit.code}</option>)}
         </select>
-        <input type="number" value={form.deposit} onChange={(event) => updateForm("deposit", event.target.value)} placeholder="Deposito" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input type="number" value={form.deposit} onChange={(event) => updateForm("deposit", event.target.value)} placeholder="Depósito" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <input value={form.contractStart} onChange={(event) => updateForm("contractStart", event.target.value)} placeholder="Inicio contrato" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <input value={form.contractEnd} onChange={(event) => updateForm("contractEnd", event.target.value)} placeholder="Fin contrato" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <input value={form.guarantor1} onChange={(event) => updateForm("guarantor1", event.target.value)} placeholder="Garante 1" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
-        <input value={form.guarantor1Phone} onChange={(event) => updateForm("guarantor1Phone", event.target.value)} placeholder="Telefono garante 1" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input value={form.guarantor1Phone} onChange={(event) => updateForm("guarantor1Phone", event.target.value)} placeholder="Teléfono garante 1" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <input value={form.guarantor2} onChange={(event) => updateForm("guarantor2", event.target.value)} placeholder="Garante 2" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
-        <input value={form.guarantor2Phone} onChange={(event) => updateForm("guarantor2Phone", event.target.value)} placeholder="Telefono garante 2" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input value={form.guarantor2Phone} onChange={(event) => updateForm("guarantor2Phone", event.target.value)} placeholder="Teléfono garante 2" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <button className="cursor-pointer rounded-2xl bg-slate-950 px-5 py-3 text-sm font-bold text-white hover:bg-[#00D38E] hover:text-[#07111F] lg:col-span-6 lg:w-fit">
           Agregar inquilino
         </button>
@@ -440,12 +440,12 @@ function TenantCards({ tenants }) {
             <span className="w-fit rounded-full bg-[#00D38E]/10 px-3 py-1 text-xs font-bold text-emerald-700">{tenant.unit}</span>
           </div>
           <div className="mt-4 grid grid-cols-2 gap-2">
-            <InfoBox label="Deposito" value={currency.format(tenant.deposit)} />
+            <InfoBox label="Depósito" value={currency.format(tenant.deposit)} />
             <InfoBox label="Contrato" value={tenant.contractEnd} />
           </div>
           <div className="mt-4 space-y-2">
-            {tenant.guarantors.map((guarantor) => (
-              <div key={`${tenant.id}-${guarantor.name}`} className="rounded-xl bg-slate-50 p-3">
+            {tenant.guarantors.map((guarantor, index) => (
+              <div key={`${tenant.id}-${index}`} className="rounded-xl bg-slate-50 p-3">
                 <p className="text-xs font-bold text-slate-500">{guarantor.relation}</p>
                 <p className="break-words font-black text-slate-950">{guarantor.name}</p>
                 <p className="text-sm text-slate-500">{guarantor.phone}</p>
@@ -468,7 +468,7 @@ function PaymentsPanel({ payments, setPayments, compact = false }) {
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Cobros mensuales</h3>
         <p className="mt-1 text-sm text-slate-500">
-          Vencen el dia 10. Desde el dia 11 se suma 1% diario sobre el alquiler.
+          Vencen el día 10. Desde el día 11 se suma 1% diario sobre el alquiler.
         </p>
       </div>
 
@@ -496,7 +496,7 @@ function PaymentsPanel({ payments, setPayments, compact = false }) {
                 <p className="mt-1 text-2xl font-black text-slate-950">{currency.format(calculated.total)}</p>
                 {!payment.paid && calculated.daysLate > 0 && (
                   <p className="mt-1 text-xs font-bold text-amber-700">
-                    {calculated.daysLate} dias de mora desde el dia {dueDay}
+                    {calculated.daysLate} días de mora desde el día {dueDay}
                   </p>
                 )}
               </div>
@@ -526,12 +526,12 @@ function ContractsPanel({ tenants, units }) {
           return (
             <article key={tenant.id} className="rounded-2xl border border-slate-200 p-4">
               <p className="break-words font-black text-slate-950">{tenant.name}</p>
-              <p className="mt-1 text-sm text-slate-500">{tenant.unit} · {unit?.address ?? "Sin direccion"}</p>
+              <p className="mt-1 text-sm text-slate-500">{tenant.unit} · {unit?.address ?? "Sin dirección"}</p>
               <div className="mt-4 grid grid-cols-2 gap-2">
                 <InfoBox label="Inicio" value={tenant.contractStart} />
                 <InfoBox label="Vence" value={tenant.contractEnd} />
                 <InfoBox label="Alquiler" value={currency.format(unit?.monthlyRent ?? 0)} />
-                <InfoBox label="Deposito" value={currency.format(tenant.deposit)} />
+                <InfoBox label="Depósito" value={currency.format(tenant.deposit)} />
               </div>
               <button type="button" className="mt-4 w-full rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-slate-500">
                 Adjuntar contrato

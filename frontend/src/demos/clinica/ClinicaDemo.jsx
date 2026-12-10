@@ -20,29 +20,29 @@ const menuItems = [
 ];
 
 const initialPatients = [
-  { id: 1, name: "Laura Mendez", phone: "2604 330 982", plan: "OSDE", lastVisit: "12/06", debt: 0, status: "Activo" },
-  { id: 2, name: "Carlos Diaz", phone: "2604 402 903", plan: "Particular", lastVisit: "10/06", debt: 18500, status: "Pendiente" },
-  { id: 3, name: "Sofia Romero", phone: "2604 991 204", plan: "Swiss Medical", lastVisit: "08/06", debt: 0, status: "Activo" },
-  { id: 4, name: "Pedro Gomez", phone: "2604 884 112", plan: "Particular", lastVisit: "05/06", debt: 12000, status: "Control" },
+  { id: 1, name: "Laura Méndez", phone: "2604 330 982", plan: "OSDE", lastVisit: "12/06", debt: 0, status: "Activo" },
+  { id: 2, name: "Carlos Díaz", phone: "2604 402 903", plan: "Particular", lastVisit: "10/06", debt: 18500, status: "Pendiente" },
+  { id: 3, name: "Sofía Romero", phone: "2604 991 204", plan: "Swiss Medical", lastVisit: "08/06", debt: 0, status: "Activo" },
+  { id: 4, name: "Pedro Gómez", phone: "2604 884 112", plan: "Particular", lastVisit: "05/06", debt: 12000, status: "Control" },
 ];
 
 const initialAppointments = [
-  { id: "C-301", patient: "Laura Mendez", doctor: "Dra. Alvarez", specialty: "Clinica general", date: "Hoy", time: "09:00", reason: "Control general", status: "Atendido", day: "Lun", amount: 22000, paid: true },
-  { id: "C-302", patient: "Carlos Diaz", doctor: "Dr. Perez", specialty: "Traumatologia", date: "Hoy", time: "10:30", reason: "Dolor de rodilla", status: "Pendiente", day: "Mar", amount: 18500, paid: false },
-  { id: "C-303", patient: "Sofia Romero", doctor: "Dra. Alvarez", specialty: "Clinica general", date: "Manana", time: "11:00", reason: "Chequeo anual", status: "Confirmado", day: "Mie", amount: 22000, paid: true },
-  { id: "C-304", patient: "Pedro Gomez", doctor: "Lic. Castro", specialty: "Kinesiologia", date: "Viernes", time: "16:00", reason: "Rehabilitacion", status: "Confirmado", day: "Vie", amount: 12000, paid: false },
+  { id: "C-301", patient: "Laura Méndez", doctor: "Dra. Álvarez", specialty: "Clínica general", date: "Hoy", time: "09:00", reason: "Control general", status: "Atendido", day: "Lun", amount: 22000, paid: true },
+  { id: "C-302", patient: "Carlos Díaz", doctor: "Dr. Pérez", specialty: "Traumatologia", date: "Hoy", time: "10:30", reason: "Dolor de rodilla", status: "Pendiente", day: "Mar", amount: 18500, paid: false },
+  { id: "C-303", patient: "Sofía Romero", doctor: "Dra. Álvarez", specialty: "Clínica general", date: "Mañana", time: "11:00", reason: "Chequeo anual", status: "Confirmado", day: "Mie", amount: 22000, paid: true },
+  { id: "C-304", patient: "Pedro Gómez", doctor: "Lic. Castro", specialty: "Kinesiologia", date: "Viernes", time: "16:00", reason: "Rehabilitación", status: "Confirmado", day: "Vie", amount: 12000, paid: false },
 ];
 
 const initialDocuments = [
-  { id: "D-81", patient: "Carlos Diaz", type: "Radiografia", status: "Pendiente", due: "Hoy" },
-  { id: "D-82", patient: "Laura Mendez", type: "Analisis de sangre", status: "Recibido", due: "Ayer" },
-  { id: "D-83", patient: "Pedro Gomez", type: "Orden medica", status: "Pendiente", due: "Viernes" },
+  { id: "D-81", patient: "Carlos Díaz", type: "Radiografia", status: "Pendiente", due: "Hoy" },
+  { id: "D-82", patient: "Laura Méndez", type: "Analisis de sangre", status: "Recibido", due: "Ayer" },
+  { id: "D-83", patient: "Pedro Gómez", type: "Orden médica", status: "Pendiente", due: "Viernes" },
 ];
 
 const initialPayments = [
-  { id: "P-701", patient: "Laura Mendez", amount: 22000, method: "Transferencia", status: "Pagado", date: "Hoy", day: "Lun" },
-  { id: "P-702", patient: "Carlos Diaz", amount: 18500, method: "Pendiente", status: "Pendiente", date: "Hoy", day: "Mar" },
-  { id: "P-703", patient: "Pedro Gomez", amount: 12000, method: "Pendiente", status: "Pendiente", date: "Viernes", day: "Vie" },
+  { id: "P-701", patient: "Laura Méndez", amount: 22000, method: "Transferencia", status: "Pagado", date: "Hoy", day: "Lun" },
+  { id: "P-702", patient: "Carlos Díaz", amount: 18500, method: "Pendiente", status: "Pendiente", date: "Hoy", day: "Mar" },
+  { id: "P-703", patient: "Pedro Gómez", amount: 12000, method: "Pendiente", status: "Pendiente", date: "Viernes", day: "Vie" },
 ];
 
 function ClinicaDemo() {
@@ -57,7 +57,7 @@ function ClinicaDemo() {
       <aside className="fixed left-0 top-0 hidden h-screen w-72 overflow-y-auto border-r border-slate-200 bg-[#07111F] p-6 pb-36 text-white lg:block">
         <Link to="/" className="cursor-pointer block">
           <h1 className="text-2xl font-black">Proyecto Prisma</h1>
-          <p className="mt-1 text-sm text-slate-400">Demo Clinica</p>
+          <p className="mt-1 text-sm text-slate-400">Demo Clínica</p>
         </Link>
 
         <nav className="mt-8 space-y-2">
@@ -173,7 +173,7 @@ function MobileTop() {
   return (
     <div className="mb-6 flex items-center justify-between gap-3 lg:hidden">
       <div className="min-w-0">
-        <h1 className="break-words text-xl font-black text-slate-950">Demo Clinica</h1>
+        <h1 className="break-words text-xl font-black text-slate-950">Demo Clínica</h1>
         <p className="text-sm text-slate-500">Proyecto Prisma</p>
       </div>
       <Link to="/" className="cursor-pointer shrink-0 rounded-xl bg-slate-950 px-4 py-2 text-sm font-bold text-white">
@@ -185,7 +185,7 @@ function MobileTop() {
 
 function ClinicaHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de clinica y quiero un sistema asi para mi consultorio."
+    "Hola Federico, vi el demo de clínica y quiero un sistema así para mi consultorio."
   );
 
   return (
@@ -194,10 +194,10 @@ function ClinicaHeader() {
         <div>
           <p className="font-bold text-[#00D38E]">Sistema demo</p>
           <h2 className="mt-2 text-3xl font-black text-slate-950 md:text-4xl">
-            Clinica Prisma
+            Clínica Prisma
           </h2>
           <p className="mt-3 max-w-2xl leading-7 text-slate-600">
-            Organiza turnos, pacientes, agenda medica, documentos pendientes y pagos.
+            Organizá turnos, pacientes, agenda médica, documentos pendientes y pagos.
           </p>
         </div>
         <div className="flex flex-wrap gap-3">
@@ -247,8 +247,8 @@ function QuickAppointment({ patients, setPatients, appointments, setAppointments
   const [form, setForm] = useState({
     patient: patients[0]?.name ?? "",
     phone: "",
-    doctor: "Dra. Alvarez",
-    specialty: "Clinica general",
+    doctor: "Dra. Álvarez",
+    specialty: "Clínica general",
     date: "Hoy",
     time: "12:00",
     reason: "",
@@ -264,7 +264,7 @@ function QuickAppointment({ patients, setPatients, appointments, setAppointments
     const knownPatient = patients.some((patient) => patient.name === form.patient.trim());
     if (!knownPatient) {
       setPatients((current) => [
-        { id: Date.now(), name: form.patient.trim(), phone: form.phone || "Sin telefono", plan: "Particular", lastVisit: "Nuevo", debt: 0, status: "Nuevo" },
+        { id: Date.now(), name: form.patient.trim(), phone: form.phone || "Sin teléfono", plan: "Particular", lastVisit: "Nuevo", debt: 0, status: "Nuevo" },
         ...current,
       ]);
     }
@@ -298,20 +298,20 @@ function QuickAppointment({ patients, setPatients, appointments, setAppointments
   return (
     <section className="rounded-3xl bg-white p-4 shadow-sm sm:p-6">
       <div className="mb-6">
-        <h3 className="text-2xl font-black text-slate-950">Agendar cita rapida</h3>
-        <p className="mt-1 text-sm text-slate-500">Carga paciente, profesional, horario y valor de consulta.</p>
+        <h3 className="text-2xl font-black text-slate-950">Agendar cita rápida</h3>
+        <p className="mt-1 text-sm text-slate-500">Cargá paciente, profesional, horario y valor de consulta.</p>
       </div>
 
       <form onSubmit={saveAppointment} className="grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 lg:grid-cols-6">
         <input value={form.patient} onChange={(event) => updateForm("patient", event.target.value)} placeholder="Paciente" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2" />
-        <input value={form.phone} onChange={(event) => updateForm("phone", event.target.value)} placeholder="Telefono nuevo paciente" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input value={form.phone} onChange={(event) => updateForm("phone", event.target.value)} placeholder="Teléfono nuevo paciente" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <select value={form.doctor} onChange={(event) => updateForm("doctor", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]">
-          <option>Dra. Alvarez</option>
-          <option>Dr. Perez</option>
+          <option>Dra. Álvarez</option>
+          <option>Dr. Pérez</option>
           <option>Lic. Castro</option>
         </select>
         <select value={form.specialty} onChange={(event) => updateForm("specialty", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]">
-          <option>Clinica general</option>
+          <option>Clínica general</option>
           <option>Traumatologia</option>
           <option>Kinesiologia</option>
           <option>Odontologia</option>
@@ -319,9 +319,9 @@ function QuickAppointment({ patients, setPatients, appointments, setAppointments
         </select>
         <select value={form.date} onChange={(event) => updateForm("date", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]">
           <option>Hoy</option>
-          <option>Manana</option>
+          <option>Mañana</option>
           <option>Viernes</option>
-          <option>Sabado</option>
+          <option>Sábado</option>
         </select>
         <input type="time" value={form.time} onChange={(event) => updateForm("time", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <input value={form.reason} onChange={(event) => updateForm("reason", event.target.value)} placeholder="Motivo" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2" />
@@ -342,7 +342,7 @@ function PatientsList({ patients, setPatients }) {
     event.preventDefault();
     if (!form.name.trim()) return;
     setPatients((current) => [
-      { id: Date.now(), name: form.name.trim(), phone: form.phone || "Sin telefono", plan: form.plan, lastVisit: "Nuevo", debt: Number(form.debt || 0), status: "Activo" },
+      { id: Date.now(), name: form.name.trim(), phone: form.phone || "Sin teléfono", plan: form.plan, lastVisit: "Nuevo", debt: Number(form.debt || 0), status: "Activo" },
       ...current,
     ]);
     setForm({ name: "", phone: "", plan: "Particular", debt: "" });
@@ -361,7 +361,7 @@ function PatientsList({ patients, setPatients }) {
 
       <form onSubmit={addPatient} className="mb-6 grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 lg:grid-cols-5">
         <input value={form.name} onChange={(event) => updateForm("name", event.target.value)} placeholder="Nombre del paciente" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2" />
-        <input value={form.phone} onChange={(event) => updateForm("phone", event.target.value)} placeholder="Telefono" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input value={form.phone} onChange={(event) => updateForm("phone", event.target.value)} placeholder="Teléfono" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <select value={form.plan} onChange={(event) => updateForm("plan", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]">
           <option>Particular</option>
           <option>OSDE</option>
@@ -386,13 +386,13 @@ function PatientsList({ patients, setPatients }) {
               <span className="w-fit shrink-0 rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-600">{patient.plan}</span>
             </div>
             <div className="mt-4 grid grid-cols-2 gap-2">
-              <InfoBox label="Ultima visita" value={patient.lastVisit} />
+              <InfoBox label="Última visita" value={patient.lastVisit} />
               <InfoBox label="Estado" value={patient.status} />
             </div>
             <div className="mt-4 rounded-xl bg-slate-50 p-3">
               <p className="text-xs font-bold text-slate-500">Saldo pendiente</p>
               <p className={patient.debt > 0 ? "mt-1 text-xl font-black text-amber-700" : "mt-1 text-xl font-black text-emerald-700"}>
-                {patient.debt > 0 ? currency.format(patient.debt) : "Al dia"}
+                {patient.debt > 0 ? currency.format(patient.debt) : "Al día"}
               </p>
             </div>
             {patient.debt > 0 && (
@@ -416,7 +416,7 @@ function AppointmentsList({ appointments, setAppointments, compact = false }) {
     <section className="rounded-3xl bg-white p-4 shadow-sm sm:p-6">
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">{compact ? "Proximas citas" : "Citas registradas"}</h3>
-        <p className="mt-1 text-sm text-slate-500">Controla horarios, profesional, motivo y estado.</p>
+        <p className="mt-1 text-sm text-slate-500">Controlá horarios, profesional, motivo y estado.</p>
       </div>
 
       <div className={compact ? "grid gap-4 md:grid-cols-2" : "grid gap-4 md:grid-cols-2 xl:grid-cols-3"}>
@@ -450,7 +450,7 @@ function AppointmentsList({ appointments, setAppointments, compact = false }) {
 }
 
 function Agenda({ appointments, setAppointments }) {
-  const days = ["Hoy", "Manana", "Viernes", "Sabado"];
+  const days = ["Hoy", "Mañana", "Viernes", "Sábado"];
   const grouped = days.map((day) => ({
     day,
     items: appointments.filter((item) => item.date === day).sort((a, b) => a.time.localeCompare(b.time)),
@@ -462,7 +462,7 @@ function Agenda({ appointments, setAppointments }) {
 
   return (
     <section className="rounded-3xl bg-white p-4 shadow-sm sm:p-6">
-      <h3 className="mb-6 text-2xl font-black text-slate-950">Agenda medica</h3>
+      <h3 className="mb-6 text-2xl font-black text-slate-950">Agenda médica</h3>
       <div className="grid gap-4 xl:grid-cols-4">
         {grouped.map((group) => (
           <article key={group.day} className="rounded-2xl border border-slate-200 p-4">
@@ -527,7 +527,7 @@ function DocumentsList({ documents, setDocuments, patients, compact = false }) {
           <input value={form.type} onChange={(event) => updateForm("type", event.target.value)} placeholder="Documento o estudio" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2" />
           <select value={form.due} onChange={(event) => updateForm("due", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]">
             <option>Hoy</option>
-            <option>Manana</option>
+            <option>Mañana</option>
             <option>Viernes</option>
           </select>
           <button className="cursor-pointer rounded-2xl bg-slate-950 px-5 py-3 text-sm font-bold text-white hover:bg-[#00D38E] hover:text-[#07111F] lg:col-span-4 lg:w-fit">
@@ -583,7 +583,7 @@ function PaymentsList({ payments, setPayments, patients, setPatients }) {
     <section className="rounded-3xl bg-white p-4 shadow-sm sm:p-6">
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Pagos</h3>
-        <p className="mt-1 text-sm text-slate-500">Registra cobros y controla saldos pendientes.</p>
+        <p className="mt-1 text-sm text-slate-500">Registrá cobros y controlá saldos pendientes.</p>
       </div>
 
       <form onSubmit={addPayment} className="mb-6 grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 lg:grid-cols-4">
@@ -654,8 +654,8 @@ function ClinicReports({ appointments, payments, patients, documents }) {
         <ReportCard label="Documentos" value={pendingDocs} />
       </div>
       <div className="grid gap-4 xl:grid-cols-2">
-        <ChartBox title="Ingresos por dia" data={daily} valueKey="income" />
-        <ChartBox title="Turnos por dia" data={daily} valueKey="appointments" dark numberOnly />
+        <ChartBox title="Ingresos por día" data={daily} valueKey="income" />
+        <ChartBox title="Turnos por día" data={daily} valueKey="appointments" dark numberOnly />
       </div>
     </section>
   );

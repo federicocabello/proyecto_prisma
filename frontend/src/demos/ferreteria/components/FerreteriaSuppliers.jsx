@@ -27,7 +27,7 @@ function FerreteriaSuppliers({ suppliers, setSuppliers }) {
       {
         id: Date.now(),
         name: form.name.trim(),
-        phone: form.phone.trim() || "Sin telefono",
+        phone: form.phone.trim() || "Sin teléfono",
         balance: Number(form.balance || 0),
         products: [{ name: form.product.trim(), cost: Number(form.cost || 0) }],
       },
@@ -82,7 +82,7 @@ function FerreteriaSuppliers({ suppliers, setSuppliers }) {
         <input
           value={form.phone}
           onChange={(event) => updateForm("phone", event.target.value)}
-          placeholder="Telefono"
+          placeholder="Teléfono"
           className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]"
         />
         <input
@@ -129,7 +129,7 @@ function FerreteriaSuppliers({ suppliers, setSuppliers }) {
               <div>
                 <p className="text-xs font-bold text-slate-500">Cuenta pendiente</p>
                 <p className={supplier.balance > 0 ? "text-xl font-black text-amber-700" : "text-xl font-black text-emerald-700"}>
-                  {supplier.balance > 0 ? currency.format(supplier.balance) : "Al dia"}
+                  {supplier.balance > 0 ? currency.format(supplier.balance) : "Al día"}
                 </p>
               </div>
 

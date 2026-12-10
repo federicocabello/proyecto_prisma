@@ -30,7 +30,7 @@ function FerreteriaClients({ clients, setClients }) {
       {
         id: Date.now(),
         name: form.name.trim(),
-        phone: form.phone.trim() || "Sin telefono",
+        phone: form.phone.trim() || "Sin teléfono",
         address: form.address.trim(),
         company: form.company.trim(),
         type: form.type,
@@ -89,7 +89,7 @@ function FerreteriaClients({ clients, setClients }) {
         <input
           value={form.phone}
           onChange={(event) => updateForm("phone", event.target.value)}
-          placeholder="Telefono"
+          placeholder="Teléfono"
           className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]"
         />
         <select
@@ -112,7 +112,7 @@ function FerreteriaClients({ clients, setClients }) {
         <input
           value={form.address}
           onChange={(event) => updateForm("address", event.target.value)}
-          placeholder="Direccion"
+          placeholder="Dirección"
           className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-3"
         />
         <label className="grid cursor-pointer gap-1 rounded-xl border border-dashed border-slate-300 bg-white px-3 py-3 text-sm font-semibold text-slate-500 lg:col-span-3">
@@ -161,7 +161,7 @@ function FerreteriaClients({ clients, setClients }) {
               <div className="mt-4 space-y-2 rounded-xl bg-slate-50 p-3 text-sm">
                 {client.address && (
                   <p className="text-slate-600">
-                    <span className="font-black text-slate-800">Direccion:</span>{" "}
+                    <span className="font-black text-slate-800">Dirección:</span>{" "}
                     {client.address}
                   </p>
                 )}
@@ -177,7 +177,7 @@ function FerreteriaClients({ clients, setClients }) {
             <div className="mt-4 rounded-xl bg-slate-50 p-3">
               <p className="text-xs font-bold text-slate-500">Saldo pendiente</p>
               <p className={client.debt > 0 ? "mt-1 text-xl font-black text-amber-700" : "mt-1 text-xl font-black text-emerald-700"}>
-                {client.debt > 0 ? currency.format(client.debt) : "Al dia"}
+                {client.debt > 0 ? currency.format(client.debt) : "Al día"}
               </p>
             </div>
 

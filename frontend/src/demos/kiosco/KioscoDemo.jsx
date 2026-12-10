@@ -11,12 +11,12 @@ const currency = new Intl.NumberFormat("es-AR", {
 
 const menuItems = [
   { id: "dashboard", label: "Dashboard", detail: "Resumen de caja, ventas y stock" },
-  { id: "venta", label: "Venta rapida", detail: "Buscar por codigo, cargar carrito y cobrar" },
+  { id: "venta", label: "Venta rápida", detail: "Buscar por código, cargar carrito y cobrar" },
   { id: "productos", label: "Productos", detail: "Lista de productos, precios, codigos y stock" },
   { id: "faltantes", label: "Faltantes", detail: "Productos con poco stock o sin unidades" },
   { id: "fiados", label: "Fiados", detail: "Clientes con cuenta pendiente" },
   { id: "proveedores", label: "Proveedores", detail: "Repartidores, productos y pagos pendientes" },
-  { id: "reportes", label: "Reportes", detail: "Ventas por dia, ganancia y productos mas vendidos" },
+  { id: "reportes", label: "Reportes", detail: "Ventas por día, ganancia y productos más vendidos" },
 ];
 
 const initialProducts = [
@@ -193,7 +193,7 @@ function KioscoDemo() {
 
 function KioscoHeader() {
   const whatsappMessage = encodeURIComponent(
-    "Hola Federico, vi el demo de kiosco y quiero un sistema asi para mi negocio."
+    "Hola Federico, vi el demo de kiosco y quiero un sistema así para mi negocio."
   );
 
   return (
@@ -205,7 +205,7 @@ function KioscoHeader() {
             Kiosco Prisma
           </h2>
           <p className="mt-3 max-w-2xl leading-7 text-slate-600">
-            Venta rapida, caja diaria, stock, codigos de barra, fiados y proveedores.
+            Venta rápida, caja diaria, stock, codigos de barra, fiados y proveedores.
           </p>
         </div>
         <div className="flex flex-wrap gap-3">
@@ -235,8 +235,8 @@ function KioscoStats({ products, sales, customers }) {
   const pending = customers.reduce((sum, customer) => sum + customer.debt, 0);
   const stats = [
     { label: "Caja cargada", value: currency.format(total), detail: `${sales.length} tickets` },
-    { label: "Productos", value: products.length, detail: "Con codigo y stock" },
-    { label: "Stock bajo", value: lowStock, detail: "Reposicion necesaria" },
+    { label: "Productos", value: products.length, detail: "Con código y stock" },
+    { label: "Stock bajo", value: lowStock, detail: "Reposición necesaria" },
     { label: "Fiados", value: currency.format(pending), detail: "Pendiente de cobro" },
   ];
 
@@ -309,9 +309,9 @@ function QuickSale({ products, setProducts, setSales, customers, cart, setCart }
   return (
     <section className="rounded-3xl bg-white p-4 shadow-sm sm:p-6">
       <div className="mb-6">
-        <h3 className="text-2xl font-black text-slate-950">Venta rapida</h3>
+        <h3 className="text-2xl font-black text-slate-950">Venta rápida</h3>
         <p className="mt-1 text-sm text-slate-500">
-          Busca por codigo de barra, nombre o categoria y arma el ticket.
+          Buscá por código de barra, nombre o categoría y armá el ticket.
         </p>
       </div>
 
@@ -321,7 +321,7 @@ function QuickSale({ products, setProducts, setSales, customers, cart, setCart }
             type="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Escanear o escribir codigo de barra"
+            placeholder="Escanear o escribir código de barra"
             className="mb-4 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-700 outline-none transition focus:border-[#00D38E] focus:bg-white"
           />
           <div className="grid gap-3 md:grid-cols-2">
@@ -468,11 +468,11 @@ function KioscoProducts({ products, setProducts }) {
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Productos</h3>
         <p className="mt-1 text-sm text-slate-500">
-          Carga productos con codigo, precio, costo y stock.
+          Cargá productos con código, precio, costo y stock.
         </p>
       </div>
       <form onSubmit={addProduct} className="mb-6 grid gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 lg:grid-cols-7">
-        <input value={form.code} onChange={(event) => updateForm("code", event.target.value)} placeholder="Codigo" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input value={form.code} onChange={(event) => updateForm("code", event.target.value)} placeholder="Código" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <input value={form.name} onChange={(event) => updateForm("name", event.target.value)} placeholder="Producto" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E] lg:col-span-2" />
         <select value={form.category} onChange={(event) => updateForm("category", event.target.value)} className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]">
           <option>Bebidas</option>
@@ -484,7 +484,7 @@ function KioscoProducts({ products, setProducts }) {
         <input type="number" value={form.stock} onChange={(event) => updateForm("stock", event.target.value)} placeholder="Stock" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <input type="number" value={form.price} onChange={(event) => updateForm("price", event.target.value)} placeholder="Precio" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <input type="number" value={form.cost} onChange={(event) => updateForm("cost", event.target.value)} placeholder="Costo" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
-        <input type="number" value={form.minStock} onChange={(event) => updateForm("minStock", event.target.value)} placeholder="Minimo" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
+        <input type="number" value={form.minStock} onChange={(event) => updateForm("minStock", event.target.value)} placeholder="Mínimo" className="rounded-xl border border-slate-200 px-3 py-3 text-sm font-semibold outline-none focus:border-[#00D38E]" />
         <button className="cursor-pointer rounded-2xl bg-slate-950 px-5 py-3 text-sm font-bold text-white hover:bg-[#00D38E] hover:text-[#07111F] lg:col-span-6 lg:w-fit">
           Agregar producto
         </button>
@@ -494,7 +494,7 @@ function KioscoProducts({ products, setProducts }) {
         type="search"
         value={search}
         onChange={(event) => setSearch(event.target.value)}
-        placeholder="Buscar por codigo, producto o categoria"
+        placeholder="Buscar por código, producto o categoría"
         className="mb-5 w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-700 outline-none transition focus:border-[#00D38E] focus:bg-white"
       />
 
@@ -506,9 +506,9 @@ function KioscoProducts({ products, setProducts }) {
           <table className="w-full min-w-[820px] text-left text-sm">
             <thead className="bg-slate-50 text-slate-500">
               <tr>
-                <th className="px-5 py-4 font-bold">Codigo</th>
+                <th className="px-5 py-4 font-bold">Código</th>
                 <th className="px-5 py-4 font-bold">Producto</th>
-                <th className="px-5 py-4 font-bold">Categoria</th>
+                <th className="px-5 py-4 font-bold">Categoría</th>
                 <th className="px-5 py-4 font-bold">Stock</th>
                 <th className="px-5 py-4 font-bold">Precio</th>
                 <th className="px-5 py-4 font-bold">Estado</th>
@@ -585,14 +585,14 @@ function KioscoMissing({ products, setProducts }) {
         {missing.map((product) => (
           <article key={product.id} className="rounded-2xl border border-red-100 bg-red-50/50 p-4">
             <p className="font-black text-slate-950">{product.name}</p>
-            <p className="mt-1 text-sm text-slate-500">{product.category} · Codigo {product.code}</p>
+            <p className="mt-1 text-sm text-slate-500">{product.category} · Código {product.code}</p>
             <div className="mt-4 grid grid-cols-2 gap-2 text-sm">
               <div className="rounded-xl bg-white p-3">
                 <p className="text-xs text-slate-500">Actual</p>
                 <p className="font-black text-slate-950">{product.stock}</p>
               </div>
               <div className="rounded-xl bg-white p-3">
-                <p className="text-xs text-slate-500">Minimo</p>
+                <p className="text-xs text-slate-500">Mínimo</p>
                 <p className="font-black text-slate-950">{product.minStock}</p>
               </div>
             </div>
@@ -601,7 +601,7 @@ function KioscoMissing({ products, setProducts }) {
               onClick={() => restock(product.id)}
               className="cursor-pointer mt-4 w-full rounded-xl bg-slate-950 px-4 py-2 text-sm font-bold text-white hover:bg-[#00D38E] hover:text-[#07111F]"
             >
-              Simular reposicion
+              Simular reposición
             </button>
           </article>
         ))}
@@ -631,7 +631,7 @@ function KioscoDebts({ customers, setCustomers, sales, setSales }) {
             <div className="mt-4 rounded-xl bg-slate-50 p-3">
               <p className="text-xs font-bold text-slate-500">Saldo pendiente</p>
               <p className={customer.debt > 0 ? "mt-1 text-xl font-black text-amber-700" : "mt-1 text-xl font-black text-emerald-700"}>
-                {customer.debt > 0 ? currency.format(customer.debt) : "Al dia"}
+                {customer.debt > 0 ? currency.format(customer.debt) : "Al día"}
               </p>
             </div>
             {customer.debt > 0 && (
@@ -682,7 +682,7 @@ function KioscoSuppliers({ suppliers, setSuppliers }) {
             <div className="mt-4 rounded-xl bg-slate-50 p-3">
               <p className="text-xs font-bold text-slate-500">Cuenta pendiente</p>
               <p className={supplier.balance > 0 ? "mt-1 text-xl font-black text-amber-700" : "mt-1 text-xl font-black text-emerald-700"}>
-                {supplier.balance > 0 ? currency.format(supplier.balance) : "Al dia"}
+                {supplier.balance > 0 ? currency.format(supplier.balance) : "Al día"}
               </p>
               {supplier.balance > 0 && (
                 <button
@@ -731,7 +731,7 @@ function KioscoReports({ products, sales, customers }) {
       <div className="mb-6">
         <h3 className="text-2xl font-black text-slate-950">Reportes</h3>
         <p className="mt-1 text-sm text-slate-500">
-          Caja, ganancia, fiados, faltantes y productos mas vendidos.
+          Caja, ganancia, fiados, faltantes y productos más vendidos.
         </p>
       </div>
       <div className="mb-6 grid gap-4 md:grid-cols-4">
@@ -741,10 +741,10 @@ function KioscoReports({ products, sales, customers }) {
         <ReportCard label="Faltantes" value={lowStock} />
       </div>
       <div className="grid gap-4 xl:grid-cols-2">
-        <ChartBox title="Ventas por dia" data={daily} valueKey="sales" />
-        <ChartBox title="Ganancias por dia" data={daily} valueKey="profit" dark />
+        <ChartBox title="Ventas por día" data={daily} valueKey="sales" />
+        <ChartBox title="Ganancias por día" data={daily} valueKey="profit" dark />
         <article className="rounded-2xl border border-slate-200 p-5 xl:col-span-2">
-          <p className="mb-4 font-black text-slate-950">Productos mas vendidos</p>
+          <p className="mb-4 font-black text-slate-950">Productos más vendidos</p>
           <div className="grid gap-3 md:grid-cols-5">
             {topProducts.map((product) => (
               <div key={product.name} className="rounded-xl bg-slate-50 p-3">
