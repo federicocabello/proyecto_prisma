@@ -23,6 +23,7 @@ const plans = [
     description:
       "Una página clara y profesional, con un asistente IA que responde las consultas de tus clientes.",
     badge: "Tu negocio en internet",
+    regalo: "Creamos o actualizamos tu perfil de negocio en Google Maps",
     featured: false,
     features: [
       "Asistente IA incluido para responder consultas",
@@ -42,6 +43,7 @@ const plans = [
     description:
       "El sistema de tu negocio con agentes automatizados para administrar todo y atender consultas en un solo lugar.",
     badge: "Completo",
+    regalo: "Creamos o actualizamos tu perfil de negocio en Google Maps",
     featured: true,
     features: [
       "Sistema web personalizado para tu rubro",
@@ -168,6 +170,21 @@ function PricingSection() {
                   </li>
                 ))}
               </ul>
+
+              {plan.regalo && (
+                <div
+                  className={`mt-5 flex gap-3 rounded-2xl border p-3 text-sm leading-6 ${plan.featured
+                    ? "border-amber-300/30 bg-amber-400/10 text-amber-100"
+                    : "border-amber-300 bg-amber-50 text-amber-900"
+                    }`}
+                >
+                  <span className="text-lg leading-6" aria-hidden="true">🎁</span>
+                  <p>
+                    <span className="font-black">De regalo: </span>
+                    {plan.regalo}
+                  </p>
+                </div>
+              )}
 
               <div className="mt-auto pt-7">
                 <a

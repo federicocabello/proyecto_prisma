@@ -211,115 +211,94 @@ body {
   box-shadow: 0 16px 35px rgba(0, 0, 0, 0.3);
 }
 
-@keyframes rocketProfitLift {
-  0%, 14% {
-    transform: translate(-18px, 24px) rotate(-28deg) scale(0.92);
-    opacity: 0;
-  }
-  24% {
-    opacity: 1;
-  }
-  52% {
-    transform: translate(8px, -12px) rotate(-12deg) scale(1.08);
-    opacity: 1;
-  }
-  82%, 100% {
-    transform: translate(40px, -78px) rotate(12deg) scale(0.9);
-    opacity: 0;
-  }
+/* Cohete que despega desde "Potenciá": se enciende, la palabra brilla y sale en diagonal dejando estela */
+.rocket-word {
+  display: inline-block;
+  position: relative;
 }
 
-@keyframes rocketProfitTrail {
-  0%, 18% {
-    transform: scaleY(0);
-    opacity: 0;
-  }
-  34% {
-    transform: scaleY(1);
-    opacity: 0.75;
-  }
-  68%, 100% {
-    transform: scaleY(0.25);
-    opacity: 0;
-  }
+.rocket-word__text {
+  animation: rocketWordGlow 4.8s ease-in-out infinite;
 }
 
-@keyframes rocketProfitSpark {
-  0%, 22% {
-    opacity: 0;
-    transform: translate(0, 0) scale(0.5);
-  }
-  40% {
-    opacity: 0.9;
-  }
-  72%, 100% {
-    opacity: 0;
-    transform: translate(-16px, 22px) scale(1);
-  }
+@keyframes rocketWordGlow {
+  0%, 8%, 40%, 100% { text-shadow: none; }
+  16%, 24% { text-shadow: 0 0 22px rgba(0, 211, 142, 0.55); }
 }
 
 .rocket-profit {
-  height: 5.5rem;
+  height: 0;
   pointer-events: none;
   position: absolute;
-  right: 0.1rem;
-  top: -0.7rem;
-  width: 5.2rem;
+  right: 0.45em;
+  top: 0.12em;
+  width: 0;
 }
 
 .rocket-profit__icon {
-  animation: rocketProfitLift 3.6s ease-in-out infinite;
+  animation: rocketLaunch 4.8s cubic-bezier(0.55, 0, 0.75, 0.2) infinite;
   display: block;
-  filter: drop-shadow(0 0 18px rgba(0, 211, 142, 0.5));
-  font-size: 2.65rem;
+  filter: drop-shadow(0 0 14px rgba(0, 211, 142, 0.6));
+  font-size: 0.62em;
+  left: -0.5em;
   line-height: 1;
   position: absolute;
-  right: 0.3rem;
-  top: 1.2rem;
-  transform-origin: center;
+  top: -0.9em;
+}
+
+@keyframes rocketLaunch {
+  0% { opacity: 0; transform: translate(0, 0.25em) scale(0.6); }
+  8% { opacity: 1; transform: translate(0, 0) scale(1); }
+  10% { transform: translate(-0.02em, 0.02em) rotate(-2deg); }
+  12% { transform: translate(0.02em, -0.02em) rotate(2deg); }
+  14% { transform: translate(-0.02em, 0.01em) rotate(-1deg); }
+  16% { opacity: 1; transform: translate(0, 0) rotate(0deg) scale(1); }
+  42% { opacity: 1; }
+  50% { opacity: 0; transform: translate(3.4em, -3.4em) scale(0.75); }
+  100% { opacity: 0; transform: translate(3.4em, -3.4em) scale(0.75); }
 }
 
 .rocket-profit__trail {
-  animation: rocketProfitTrail 3.6s ease-in-out infinite;
-  background: linear-gradient(180deg, rgba(0, 211, 142, 0), rgba(0, 211, 142, 0.75));
+  animation: rocketTrail 4.8s cubic-bezier(0.55, 0, 0.75, 0.2) infinite;
+  background: linear-gradient(90deg, rgba(0, 211, 142, 0), rgba(0, 211, 142, 0.85));
   border-radius: 999px;
-  bottom: 0.55rem;
-  height: 3.2rem;
+  height: 0.07em;
+  left: -0.25em;
   position: absolute;
-  right: 1.5rem;
-  rotate: 32deg;
-  transform-origin: bottom;
-  width: 0.28rem;
+  rotate: -45deg;
+  top: -0.35em;
+  transform-origin: left center;
+  width: 4.6em;
+}
+
+@keyframes rocketTrail {
+  0%, 16% { opacity: 0; transform: scaleX(0); }
+  30% { opacity: 0.9; }
+  50% { opacity: 0.6; transform: scaleX(1); }
+  70%, 100% { opacity: 0; transform: scaleX(1); }
 }
 
 .rocket-profit__spark {
-  animation: rocketProfitSpark 3.6s ease-in-out infinite;
-  background: #00D38E;
+  animation: rocketSmoke 4.8s ease-out infinite;
+  background: rgba(0, 211, 142, 0.55);
   border-radius: 999px;
-  height: 0.4rem;
+  height: 0.22em;
+  left: -0.6em;
   position: absolute;
-  width: 0.4rem;
-}
-
-.rocket-profit__spark--one {
-  bottom: 1.15rem;
-  right: 2.55rem;
+  top: -0.2em;
+  width: 0.22em;
 }
 
 .rocket-profit__spark--two {
-  animation-delay: 0.15s;
-  bottom: 1.85rem;
-  right: 1.95rem;
-  scale: 0.75;
+  --dx: 0.45em;
+  animation-delay: 0.08s;
+  left: -0.35em;
 }
 
-@media (max-width: 640px) {
-  .rocket-profit {
-    right: -0.15rem;
-    top: -0.25rem;
-    scale: 0.78;
-    transform-origin: top right;
-  }
+@keyframes rocketSmoke {
+  0%, 9% { opacity: 0; transform: translate(0, 0) scale(0.4); }
+  14% { opacity: 0.9; }
+  30%, 100% { opacity: 0; transform: translate(calc(-0.35em + var(--dx, 0em)), 0.35em) scale(2.4); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -332,12 +311,46 @@ body {
   .footer-scan-line,
   .rocket-profit__icon,
   .rocket-profit__trail,
-  .rocket-profit__spark {
+  .rocket-profit__spark,
+  .rocket-word__text {
     animation: none;
   }
 
   .rocket-profit__icon {
     opacity: 1;
-    transform: translate(0, 0) rotate(-12deg);
+    transform: none;
   }
+}
+
+/* Chat de Agentes IA: burbujas que entran y puntitos de "escribiendo" */
+.chat-burbuja {
+  animation: chatBurbuja 300ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+.chat-burbuja--bot { transform-origin: left bottom; }
+.chat-burbuja--cliente { transform-origin: right bottom; }
+
+@keyframes chatBurbuja {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+}
+
+.chat-escribiendo span {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #94a3b8;
+  animation: chatPuntito 1s ease-in-out infinite;
+}
+.chat-escribiendo span:nth-child(2) { animation-delay: 0.15s; }
+.chat-escribiendo span:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes chatPuntito {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30% { transform: translateY(-4px); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chat-burbuja, .chat-escribiendo span { animation: none; }
 }

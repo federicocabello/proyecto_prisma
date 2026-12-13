@@ -9,7 +9,6 @@ const demos = [
       "Buscá productos, vendé rápido, controlá stock, presupuestos, proveedores y caja.",
     tag: "Inventario y ventas",
     path: "/demo/ferreteria",
-    active: true,
   },
   {
     icon: "🎨",
@@ -18,7 +17,6 @@ const demos = [
       "Organizá pinturas, colores, mezclas, presupuestos, ventas y productos faltantes.",
     tag: "Comercio especializado",
     path: "/demo/pintureria",
-    active: true,
   },
   {
     icon: "🏪",
@@ -27,7 +25,6 @@ const demos = [
       "Venta rápida, lector de código, control de caja, stock, fiados y proveedores.",
     tag: "Caja y código de barra",
     path: "/demo/kiosco",
-    active: true,
   },
   {
     icon: "💈",
@@ -36,7 +33,6 @@ const demos = [
       "Agendá turnos, cargá clientes, servicios, barberos e ingresos del día.",
     tag: "Turnos y servicios",
     path: "/demo/barberia",
-    active: true,
   },
   {
     icon: "🏥",
@@ -45,7 +41,14 @@ const demos = [
       "Agenda médica, pacientes, citas, documentos pendientes, pagos y seguimiento.",
     tag: "Pacientes y atención",
     path: "/demo/clinica",
-    active: true,
+  },
+  {
+    icon: "💇‍♀️",
+    title: "Microapp de turnos",
+    description:
+      "Para peluquerías, estética y barberías: tus clientes reservan solos desde el celular y vos ves la agenda al instante.",
+    tag: "Microapp · Turnos online",
+    path: "/demo/turnos",
   },
   {
     icon: "🏘️",
@@ -54,7 +57,6 @@ const demos = [
       "Controlá propiedades, inquilinos, cobros mensuales, contratos y mantenimientos.",
     tag: "Alquileres y propiedades",
     path: "/demo/rentas",
-    active: true,
   },
 ];
 
@@ -173,21 +175,12 @@ function DemoSection() {
                   </div>
 
                   <div className="mt-8">
-                    {demo.active ? (
-                      <Link
+                    <Link
                         to={demo.path}
                         className="cursor-pointer block rounded-2xl bg-slate-950 px-5 py-4 text-center text-sm font-black text-white transition hover:bg-[#00D38E] hover:text-[#07111F]"
                       >
                         Ver demo
                       </Link>
-                    ) : (
-                      <button
-                        disabled
-                        className="w-full cursor-not-allowed rounded-2xl bg-slate-200 px-5 py-4 text-sm font-black text-slate-500"
-                      >
-                        Próximamente
-                      </button>
-                    )}
                   </div>
 
                   {isCenter && (

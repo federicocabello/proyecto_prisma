@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 const microapps = [
   {
     icon: "📅",
@@ -90,12 +91,20 @@ function MicroappsSection() {
             ))}
           </div>
 
-          <a
-            href="#contacto"
-            className="block rounded-2xl bg-[#00D38E] px-6 py-4 text-center font-black text-[#07111F] hover:bg-emerald-300"
-          >
-            Quiero una microapp
-          </a>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <Link
+              to="/demo/turnos"
+              className="block rounded-2xl border border-[#00D38E]/50 px-6 py-4 text-center font-black text-[#00D38E] hover:bg-[#00D38E]/10"
+            >
+              Probar la demo de turnos
+            </Link>
+            <a
+              href="#contacto"
+              className="block rounded-2xl bg-[#00D38E] px-6 py-4 text-center font-black text-[#07111F] hover:bg-emerald-300"
+            >
+              Quiero una microapp
+            </a>
+          </div>
         </div>
       </div>
     </section>

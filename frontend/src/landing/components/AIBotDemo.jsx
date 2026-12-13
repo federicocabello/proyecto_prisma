@@ -1,3 +1,5 @@
+import { useEffect, useRef, useState } from "react";
+
 const messages = [
   {
     from: "client",
@@ -25,7 +27,54 @@ const messages = [
   },
 ];
 
+// La conversación se escribe sola cuando el chat aparece en pantalla:
+// antes de cada respuesta del bot se ven los puntitos de "escribiendo".
+function useConversacion(total) {
+  const ref = useRef(null);
+  const [visibles, setVisibles] = useState(0);
+  const [escribiendo, setEscribiendo] = useState(false);
+  const [sinAnimacion] = useState(
+    () => typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  );
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || sinAnimacion) return;
+    const timers = [];
+    const obs = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        obs.disconnect();
+        let t = 300;
+        messages.forEach((m, i) => {
+          if (m.from === "bot") {
+            timers.push(setTimeout(() => setEscribiendo(true), t));
+            t += 1100;
+          }
+          timers.push(
+            setTimeout(() => {
+              setEscribiendo(false);
+              setVisibles(i + 1);
+            }, t)
+          );
+          t += m.from === "bot" ? 700 : 900;
+        });
+      },
+      { threshold: 0.35 }
+    );
+    obs.observe(el);
+    return () => {
+      obs.disconnect();
+      timers.forEach(clearTimeout);
+    };
+  }, [sinAnimacion]);
+
+  return { ref, visibles: sinAnimacion ? total : visibles, escribiendo };
+}
+
 function AIBotDemo() {
+  const { ref, visibles, escribiendo } = useConversacion(messages.length);
+
   return (
     <section id="chatbot" className="bg-slate-50 px-5 py-20 text-slate-900 md:px-6">
       <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:items-center">
@@ -66,7 +115,7 @@ function AIBotDemo() {
           </div>
         </div>
 
-        <div className="rounded-4xl bg-[#07111F] p-4 shadow-2xl">
+        <div ref={ref} className="rounded-4xl bg-[#07111F] p-4 shadow-2xl">
           <div className="rounded-3xl bg-[#0B1628] p-5">
             <div className="mb-5 flex items-center justify-between border-b border-white/10 pb-4">
               <div>
@@ -84,14 +133,14 @@ function AIBotDemo() {
               </span>
             </div>
 
-            <div className="space-y-3">
-              {messages.map((message, index) => {
+            <div className="flex min-h-[430px] flex-col justify-end space-y-3" aria-live="polite">
+              {messages.slice(0, visibles).map((message, index) => {
                 const isBot = message.from === "bot";
 
                 return (
                   <div
                     key={index}
-                    className={`flex ${isBot ? "justify-start" : "justify-end"}`}
+                    className={`chat-burbuja flex ${isBot ? "justify-start chat-burbuja--bot" : "justify-end chat-burbuja--cliente"}`}
                   >
                     <div
                       className={`max-w-[85%] rounded-2xl px-4 py-3 text-sm leading-6 ${isBot
@@ -104,6 +153,16 @@ function AIBotDemo() {
                   </div>
                 );
               })}
+
+              {escribiendo && (
+                <div className="chat-burbuja chat-burbuja--bot flex justify-start" aria-hidden="true">
+                  <div className="chat-escribiendo flex items-center gap-1 rounded-2xl bg-white/10 px-4 py-4">
+                    <span />
+                    <span />
+                    <span />
+                  </div>
+                </div>
+              )}
             </div>
 
             <div className="mt-5 rounded-2xl border border-white/10 bg-white/5 p-3 text-sm text-slate-400">

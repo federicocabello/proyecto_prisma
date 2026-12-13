@@ -13,15 +13,17 @@ function Hero() {
             Desarrollo · Automatización · Marketing
           </span>
 
-          <h1 className="relative mt-7 max-w-3xl pr-12 text-4xl font-black leading-tight tracking-tight text-white sm:pr-20 sm:text-5xl md:pr-28 md:text-6xl">
-            Potenciá{" "}
-            tus <span className="text-[#00D38E]">ganancias</span> con nuestras herramientas
-            <span className="rocket-profit" aria-hidden="true">
+          <h1 className="relative mt-7 max-w-3xl text-4xl font-black leading-tight tracking-tight text-white sm:text-5xl md:text-6xl">
+            <span className="rocket-word">
+              <span className="rocket-word__text">Potenciá</span>
+              <span className="rocket-profit" aria-hidden="true">
               <span className="rocket-profit__trail" />
               <span className="rocket-profit__spark rocket-profit__spark--one" />
               <span className="rocket-profit__spark rocket-profit__spark--two" />
               <span className="rocket-profit__icon">🚀</span>
-            </span>
+              </span>
+            </span>{" "}
+            tus <span className="text-[#00D38E]">ganancias</span> con nuestras herramientas
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-8 text-slate-300 md:text-lg">

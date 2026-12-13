@@ -8,6 +8,7 @@ import KioscoDemo from "./demos/kiosco/KioscoDemo";
 import BarberiaDemo from "./demos/barberia/BarberiaDemo";
 import ClinicaDemo from "./demos/clinica/ClinicaDemo";
 import RentasDemo from "./demos/rentas/RentasDemo";
+import TurnosDemo from "./demos/turnos/TurnosDemo";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -32,6 +33,7 @@ function App() {
         <Route path="/demo/barberia" element={<BarberiaDemo />} />
         <Route path="/demo/clinica" element={<ClinicaDemo />} />
         <Route path="/demo/rentas" element={<RentasDemo />} />
+        <Route path="/demo/turnos" element={<TurnosDemo />} />
       </Routes>
     </BrowserRouter>
   );
