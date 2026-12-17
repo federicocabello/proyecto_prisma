@@ -19,6 +19,22 @@ const demos = [
     path: "/demo/pintureria",
   },
   {
+    icon: "🔧",
+    title: "Sistema para Taller Mecánico",
+    description:
+      "Recibí el auto por patente, armá el presupuesto, mandalo por WhatsApp y seguí cada orden de trabajo.",
+    tag: "Presupuestos y órdenes",
+    path: "/demo/taller",
+  },
+  {
+    icon: "🍗",
+    title: "Sistema para Rotisería",
+    description:
+      "Catálogo propio para pedir sin comisión de apps, pedidos en cocina y reparto, viandas semanales y caja.",
+    tag: "Pedidos y delivery",
+    path: "/demo/rotiseria",
+  },
+  {
     icon: "🏪",
     title: "Sistema para Kiosco",
     description:
