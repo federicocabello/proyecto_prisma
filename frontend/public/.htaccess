@@ -4,6 +4,12 @@
   RewriteEngine On
   RewriteBase /
   RewriteRule ^index\.html$ - [L]
+  # /demo sola (la carpeta de las páginas de demos) vuelve al inicio.
+  RewriteRule ^demo/?$ / [R=301,L]
+  # Cada demo tiene su página con título y descripción propios (dist/demo/taller.html, etc.):
+  # /demo/taller se sirve con demo/taller.html sin cambiar la dirección.
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)$ $1.html [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . /index.html [L]

@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 
+import { datosSeo } from "./seo";
 import Home from "./landing/pages/Home";
 import FerreteriaDemo from "./demos/ferreteria/FerreteriaDemo";
 import PintureriaDemo from "./demos/pintureria/PintureriaDemo";
@@ -22,10 +23,30 @@ function ScrollToTop() {
   return null;
 }
 
+// Al navegar dentro de la web, actualiza el título y la descripción de la página.
+function SeoRuta() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const ruta = pathname.length > 1 ? pathname.replace(/\/$/, "") : pathname;
+    const d = datosSeo(ruta);
+    document.title = d.title;
+    const poner = (selector, valor) => document.querySelector(selector)?.setAttribute("content", valor);
+    poner('meta[name="description"]', d.description);
+    poner('meta[property="og:title"]', d.ogTitle);
+    poner('meta[property="og:description"]', d.ogDescription);
+    poner('meta[property="og:url"]', d.url);
+    document.querySelector('link[rel="canonical"]')?.setAttribute("href", d.url);
+  }, [pathname]);
+
+  return null;
+}
+
 function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <SeoRuta />
       <Routes>
         <Route path="/" element={<Home />} />
 
